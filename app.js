@@ -12,6 +12,9 @@ const ls = {
 const PALETA = ['#d1495b', '#e9a23b', '#00798c', '#30638e', '#a2557a', '#5c6b73'];
 const COR_SERRA = '#2f7a43';
 const VINHO = '#5b1a36';
+// Chave pública de propósito: chaves do Maps no navegador ficam visíveis. Protegem: restrição ao
+// endereço do site e às duas APIs, e as cotas diárias no Google Cloud.
+const CHAVE = 'AIzaSyDTs0rfu8vgNhNTSZEMTlFz04K2WWTLYpc';
 const LIMITE_PADRAO = 150; // sem nota/avaliações a busca é Nearby Search Pro: 5.000 grátis/mês
 const CENTRO = {lat: -23.19, lng: -46.89};
 
@@ -60,11 +63,10 @@ const corDe = p => p.tipo === 'reserva' ? COR_SERRA : PALETA[p.cor % PALETA.leng
 /* ---------- uso diário (proteção de custo) ---------- */
 function hoje() { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; }
 function uso() { try { const u = JSON.parse(ls.get('bj:uso') || '{}'); return u.dia === hoje() ? u : {dia: hoje(), n: 0}; } catch { return {dia: hoje(), n: 0}; } }
-if (ls.get('bj:limite') === '30') ls.del('bj:limite'); // 30 era o padrão antigo
-const limite = () => Number(ls.get('bj:limite')) || LIMITE_PADRAO;
+const limite = () => LIMITE_PADRAO;
 function gastarBusca() {
   const u = uso();
-  if (u.n >= limite()) throw new Error(`Limite de ${limite()} buscas por dia atingido. Dá para mudar no menu ☰.`);
+  if (u.n >= limite()) throw new Error(`Limite de ${limite()} buscas por dia atingido. Tente de novo amanhã.`);
   u.n++; ls.set('bj:uso', JSON.stringify(u));
 }
 
@@ -130,9 +132,8 @@ function mostrarFicha(id) {
     </div>`;
   destacar(); enquadrar(id); topoPainel();
   if (!G) {
-    const comChave = !!ls.get('bj:chave') && !googleFalhou;
-    $('#fotos').outerHTML = `<div class="fotosVazio">${comChave ? 'Carregando o Google…' : 'Fotos e lugares aparecem com a chave do Google'}</div>`;
-    $('#lugares').innerHTML = comChave ? '' : `<li class="estado">Adicione a chave do Google no menu ☰ para ver pontos, restaurantes, lojas e serviços.</li>`;
+    $('#fotos').outerHTML = `<div class="fotosVazio">${googleFalhou ? 'Fotos e lugares indisponíveis agora' : 'Carregando o Google…'}</div>`;
+    $('#lugares').innerHTML = googleFalhou ? `<li class="estado">O Google Maps não respondeu. Tente recarregar mais tarde.</li>` : '';
     return;
   }
   carregarAba(id);
@@ -223,7 +224,7 @@ async function iniciarGoogle(chave) {
   window.gm_authFailure = () => {
     G = null; gmap = null; pontos = null; rotulos = null; googleFalhou = true;
     usarMapaLivre().then(rota);
-    avisar('O Google recusou a chave. Confira a chave e as restrições dela no Google Cloud.', {rotulo: 'Configurar', fazer: abrirConfig});
+    avisar('O Google recusou a chave. Mostrando só os contornos dos bairros.');
   };
   await carregarScript(chave);
   const {Map: GMap, OverlayView} = await google.maps.importLibrary('maps');
@@ -403,7 +404,7 @@ async function buscar(ev) {
   const achados = bairros.filter(f => norm(f.properties.nome).includes(nq));
   const exato = bairros.find(f => norm(f.properties.nome) === nq);
   if (exato || achados.length === 1) { $('#q').value = ''; $('#q').blur(); selecionar((exato || achados[0]).properties.id); return; }
-  if (!G) { avisar('Sem a chave do Google, a busca só acha nomes de bairros.', {rotulo: 'Configurar', fazer: abrirConfig}); return; }
+  if (!G) { avisar('Sem o Google Maps agora, a busca só acha nomes de bairros.'); return; }
   try {
     gastarBusca();
     const [x0, y0, x1, y1] = bboxTotal;
@@ -435,33 +436,11 @@ function ondeEstou() {
   }, err => avisar('Não consegui sua localização: ' + err.message), {enableHighAccuracy: true, timeout: 15000});
 }
 
-/* ---------- configurações ---------- */
-function abrirConfig() {
-  $('#chave').value = ls.get('bj:chave') || '';
-  $('#limite').value = limite();
-  const u = uso();
-  $('#uso').textContent = `Hoje: ${u.n} de ${limite()} buscas no Google. As fotos só carregam quando aparecem na tela.`;
-  $('#config').hidden = false; $('#chave').focus();
-}
-const fecharConfig = () => { $('#config').hidden = true; };
-
 /* ---------- eventos ---------- */
 $('#busca').addEventListener('submit', buscar);
 $('#q').addEventListener('input', () => { if (sel) location.hash = ''; else renderLista(); });
 $('#ordem').addEventListener('change', renderLista);
 $('#ondeEstou').addEventListener('click', ondeEstou);
-$('#abrirConfig').addEventListener('click', abrirConfig);
-$('#fecharConfig').addEventListener('click', fecharConfig);
-$('#config').addEventListener('click', e => { if (e.target.id === 'config') fecharConfig(); });
-document.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('#config').hidden) fecharConfig(); });
-$('#removerChave').addEventListener('click', () => { ls.del('bj:chave'); location.reload(); });
-$('#formConfig').addEventListener('submit', e => {
-  e.preventDefault();
-  const nova = $('#chave').value.trim(), antiga = ls.get('bj:chave') || '';
-  ls.set('bj:limite', String(Math.max(10, Number($('#limite').value) || LIMITE_PADRAO)));
-  if (nova !== antiga) { nova ? ls.set('bj:chave', nova) : ls.del('bj:chave'); location.reload(); return; }
-  fecharConfig();
-});
 $('#painel').addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
   if (b.dataset.voltar !== undefined) { location.hash = ''; return; }
@@ -504,13 +483,8 @@ let geo = null;
   renderLista();
   desenharSvg();
   rota();
-  const chave = ls.get('bj:chave');
-  if (!chave) {
-    await usarMapaLivre();
-    avisar('Com a chave do Google aparecem fotos, restaurantes, lojas e serviços de cada bairro.', {rotulo: 'Configurar', fazer: abrirConfig});
-    return;
-  }
-  try { await iniciarGoogle(chave); rota(); }
-  catch (e) { googleFalhou = true; await usarMapaLivre(); rota(); avisar((e.message || 'Erro no Google Maps.') + ' Usando só os contornos.', {rotulo: 'Configurar', fazer: abrirConfig}); }
+  ls.del('bj:chave'); ls.del('bj:limite'); // sobras da época da chave no menu ☰
+  try { await iniciarGoogle(CHAVE); rota(); }
+  catch (e) { googleFalhou = true; await usarMapaLivre(); rota(); avisar((e.message || 'Erro no Google Maps.') + ' Usando só os contornos.'); }
 })();
 }

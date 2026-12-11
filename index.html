@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="estilo.css?v=6">
+<link rel="stylesheet" href="estilo.css?v=7">
 </head>
 <body>
 <header id="topo">
@@ -22,9 +22,6 @@
   </form>
   <button id="ondeEstou" type="button" title="Em que bairro estou?" aria-label="Em que bairro estou?">
     <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="12" r="7.5" fill="none" stroke="currentColor" stroke-width="2"/></svg>
-  </button>
-  <button id="abrirConfig" type="button" title="Configurações" aria-label="Configurações">
-    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M4 6h16v2H4zm0 5h16v2H4zm0 5h16v2H4z"/></svg>
   </button>
 </header>
 
@@ -50,24 +47,7 @@
   </aside>
 </main>
 
-<div id="config" class="modal" hidden>
-  <form id="formConfig" class="caixa">
-    <h2>Chave do Google</h2>
-    <p>Para o mapa de ruas, as fotos e os lugares, cole aqui a chave de API do Google Maps. Ela fica só neste aparelho.</p>
-    <input id="chave" type="text" autocomplete="off" spellcheck="false" placeholder="AIza…" aria-label="Chave de API do Google Maps">
-    <label class="linha">Limite de buscas por dia
-      <input id="limite" type="number" min="10" max="2000" step="10" inputmode="numeric">
-    </label>
-    <p class="uso" id="uso"></p>
-    <div class="botoes">
-      <button type="button" id="removerChave" class="sec">Remover chave</button>
-      <button type="button" id="fecharConfig" class="sec">Fechar</button>
-      <button type="submit">Salvar</button>
-    </div>
-    <p class="mini">Sem chave, o mapa mostra só os contornos dos bairros.</p>
-  </form>
-</div>
 
-<script src="app.js?v=6"></script>
+<script src="app.js?v=7"></script>
 </body>
 </html>

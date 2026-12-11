@@ -3,11 +3,12 @@
 Mapa interativo dos 73 bairros oficiais de Jundiaí e da Serra do Japi. Toque num bairro (no mapa ou na lista)
 para ver fotos, pontos, restaurantes, lojas e serviços do Google Maps, os bairros vizinhos e links.
 
-- **Sem chave do Google:** contornos dos bairros, lista, busca por nome, vizinhos e "em que bairro estou".
-- **Com a chave:** mapa de ruas do Google, fotos, lugares por categoria e busca por rua ou lugar ("Jardim
-  Paris", "Rua do Retiro") que diz em que bairro fica.
+Qualquer pessoa pode usar: mapa de ruas do Google, fotos, lugares por categoria e busca por rua ou lugar
+("Jardim Paris", "Rua do Retiro") que diz em que bairro fica. Se o Google falhar, o mapa cai para
+MapLibre + OpenFreeMap (só contornos, lista, busca por nome, vizinhos e "em que bairro estou").
 
-A chave fica só no aparelho (no `localStorage` do navegador), nunca no código.
+A chave do Google está no `app.js`, de propósito: chaves do Maps usadas no navegador são sempre visíveis. O que
+protege é a restrição ao endereço do site e às duas APIs e as cotas diárias no Google Cloud.
 
 ## Chave do Google (uma vez)
 
@@ -23,8 +24,8 @@ A chave fica só no aparelho (no `localStorage` do navegador), nunca no código.
    - *APIs e serviços → Places API (New) → Cotas:* baixe os limites "por dia" das buscas: Nearby para 150 e Text Search para 30. Sem nota
      nem avaliações, a busca é cobrada como Pro (5.000 grátis por mês).
    - *Faturamento → Orçamentos e alertas:* um orçamento de R$ 10 com alerta por e-mail (o alerta avisa, não bloqueia).
-   - A página tem também um limite próprio de buscas por dia (padrão 150, no menu ☰).
-6. Abra a página, toque em ☰, cole a chave e salve.
+   - A página tem também um limite próprio de buscas por dia e por aparelho (`LIMITE_PADRAO` no `app.js`).
+6. Ponha a chave em `CHAVE`, no começo do `app.js`.
 
 ### Quanto cada coisa gasta
 
