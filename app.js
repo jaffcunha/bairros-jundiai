@@ -30,6 +30,7 @@ let sel = null, aba = 'pontos';
 let G = null;            // {Place, Rank} quando o Google carregou
 let googleFalhou = false;
 let gmap = null, pontos = null, rotulos = null;
+let lmap = null, lcamada = null, lrotulo = null, lvoce = null; // mapa livre (Leaflet + OpenStreetMap)
 const cache = new Map(); // `${bairro}:${categoria}` -> Promise<Place[]> (só nesta sessão)
 
 /* ---------- geometria ---------- */
@@ -221,7 +222,7 @@ function carregarScript(chave) {
 async function iniciarGoogle(chave) {
   window.gm_authFailure = () => {
     G = null; gmap = null; pontos = null; rotulos = null; googleFalhou = true;
-    desenharSvg(); rota();
+    usarMapaLivre().then(rota);
     avisar('O Google recusou a chave. Confira a chave e as restrições dela no Google Cloud.', {rotulo: 'Configurar', fazer: abrirConfig});
   };
   await carregarScript(chave);
@@ -242,8 +243,9 @@ async function iniciarGoogle(chave) {
       strokeColor: s ? VINHO : '#ffffff', strokeWeight: s ? 4 : 1.2, zIndex: s ? 2 : 1};
   });
   gmap.data.addListener('click', e => { limparAviso(); selecionar(e.feature.getProperty('id')); });
-  gmap.data.addListener('mouseover', e => gmap.data.overrideStyle(e.feature, {fillOpacity: 0.5}));
-  gmap.data.addListener('mouseout', () => gmap.data.revertStyle());
+  gmap.data.addListener('mouseover', e => { gmap.data.overrideStyle(e.feature, {fillOpacity: 0.5}); mostrarDica(e.feature.getProperty('nome'), e.domEvent); });
+  gmap.data.addListener('mousemove', e => mostrarDica(e.feature.getProperty('nome'), e.domEvent));
+  gmap.data.addListener('mouseout', () => { gmap.data.revertStyle(); esconderDica(); });
 
   pontos = new google.maps.Data({map: gmap});
   pontos.setStyle(f => f.getProperty('voce')
@@ -284,9 +286,58 @@ function mostrarPontos(places) {
 }
 function limparPontos() { if (pontos) pontos.forEach(f => { if (!f.getProperty('voce')) pontos.remove(f); }); }
 function marcarVoce(lat, lng) {
+  if (lmap) {
+    if (lvoce) lvoce.remove();
+    lvoce = L.circleMarker([lat, lng], {radius: 8, color: '#fff', weight: 3, fillColor: '#1a73e8', fillOpacity: 1}).addTo(lmap);
+    return;
+  }
   if (!pontos) return;
   pontos.forEach(f => { if (f.getProperty('voce')) pontos.remove(f); });
   pontos.add({geometry: {lat, lng}, properties: {voce: true}});
+}
+
+/* ---------- dica com o nome (mouse) ---------- */
+function mostrarDica(nome, ev) {
+  if (!ev || !('clientX' in ev) || !matchMedia('(hover:hover)').matches) return;
+  let d = $('#dica');
+  if (!d) { d = document.createElement('div'); d.id = 'dica'; document.body.append(d); }
+  d.textContent = nome; d.hidden = false;
+  d.style.left = ev.clientX + 'px'; d.style.top = ev.clientY + 'px';
+}
+function esconderDica() { const d = $('#dica'); if (d) d.hidden = true; }
+
+/* ---------- mapa livre: Leaflet + OpenStreetMap (sem chave) ---------- */
+const LEAFLET = 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/';
+function carregarArquivo(tag, url) {
+  return new Promise((ok, erro) => {
+    const el = document.createElement(tag);
+    if (tag === 'link') { el.rel = 'stylesheet'; el.href = url; } else { el.src = url; }
+    el.onload = ok; el.onerror = () => erro(new Error('Não consegui carregar o mapa de ruas.'));
+    document.head.append(el);
+  });
+}
+const estiloLivre = f => {
+  const s = f.properties.id === sel;
+  return {fillColor: corDe(f.properties), fillOpacity: s ? 0.08 : 0.25, color: s ? VINHO : '#ffffff', weight: s ? 4 : 1.5, opacity: s ? 1 : 0.9};
+};
+async function iniciarLivre() {
+  if (!window.L) await Promise.all([carregarArquivo('link', LEAFLET + 'leaflet.min.css'), carregarArquivo('script', LEAFLET + 'leaflet.min.js')]);
+  $('#mapa').innerHTML = '';
+  lmap = L.map($('#mapa'), {zoomSnap: 0.5});
+  L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
+    subdomains: 'abcd', maxZoom: 19,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>',
+  }).addTo(lmap);
+  lcamada = L.geoJSON(geo, {
+    style: estiloLivre,
+    onEachFeature: (f, camada) => {
+      camada.bindTooltip(f.properties.nome, {sticky: true, direction: 'top', offset: [0, -8], className: 'dicaLivre'});
+      camada.on('click', () => { limparAviso(); selecionar(f.properties.id); });
+      camada.on('mouseover', () => camada.setStyle({fillOpacity: 0.45}));
+      camada.on('mouseout', () => lcamada.resetStyle(camada));
+    },
+  }).addTo(lmap);
+  destacar(); enquadrar(sel);
 }
 
 /* ---------- mapa: contornos sem chave ---------- */
@@ -296,7 +347,7 @@ function desenharSvg() {
   const ordem = bairros.slice().sort((a, b) => (a.properties.id === sel) - (b.properties.id === sel));
   const caminhos = ordem.map(f => {
     const d = poligonos(f.geometry).map(pol => pol.map(anel => 'M' + anel.map(pr).join('L') + 'Z').join('')).join('');
-    return `<path d="${d}" fill="${corDe(f.properties)}" data-id="${esc(f.properties.id)}" class="${f.properties.id === sel ? 'sel' : ''}"><title>${esc(f.properties.nome)}</title></path>`;
+    return `<path d="${d}" fill="${corDe(f.properties)}" data-id="${esc(f.properties.id)}" class="${f.properties.id === sel ? 'sel' : ''}"></path>`;
   }).join('');
   const s = sel && porId[sel];
   const rot = s ? (() => { const [x, y] = pr(s.properties.rotulo).split(','); return `<text x="${x}" y="${y}" font-size="${(y1 - y0) * E / 30}">${esc(s.properties.nome)}</text>`; })() : '';
@@ -305,12 +356,21 @@ function desenharSvg() {
 
 function destacar() {
   if (gmap) { gmap.data.setStyle(gmap.data.getStyle()); rotulos?.draw(); }
+  else if (lmap) {
+    lcamada.setStyle(estiloLivre);
+    lcamada.eachLayer(c => { if (c.feature.properties.id === sel) c.bringToFront(); });
+    if (lrotulo) { lrotulo.remove(); lrotulo = null; }
+    if (sel) {
+      const [lng, lat] = porId[sel].properties.rotulo;
+      lrotulo = L.marker([lat, lng], {interactive: false, keyboard: false, icon: L.divIcon({className: 'rotuloLivre', html: `<span>${esc(porId[sel].properties.nome)}</span>`, iconSize: null})}).addTo(lmap);
+    }
+  }
   else if (bboxTotal) desenharSvg();
 }
 function enquadrar(id) {
-  if (!gmap) return;
   const [x0, y0, x1, y1] = id ? porId[id].bbox : bboxTotal;
-  gmap.fitBounds({west: x0, south: y0, east: x1, north: y1}, 24);
+  if (gmap) gmap.fitBounds({west: x0, south: y0, east: x1, north: y1}, 24);
+  else if (lmap) lmap.fitBounds([[y0, x0], [y1, x1]], {padding: [16, 16]});
 }
 
 /* ---------- busca e localização ---------- */
@@ -396,9 +456,18 @@ $('#mapa').addEventListener('click', e => {
   const p = e.target.closest('path[data-id]');
   if (p) { limparAviso(); selecionar(p.dataset.id); }
 });
+$('#mapa').addEventListener('mousemove', e => {
+  const p = e.target.closest?.('path[data-id]');
+  if (p) mostrarDica(porId[p.dataset.id].properties.nome, e); else esconderDica();
+});
+$('#mapa').addEventListener('mouseleave', esconderDica);
 window.addEventListener('hashchange', rota);
 
 /* ---------- início ---------- */
+async function usarMapaLivre() {
+  try { await iniciarLivre(); }
+  catch (e) { lmap = null; desenharSvg(); avisar(e.message + ' Mostrando só os contornos.'); }
+}
 let geo = null;
 (async () => {
   try {
@@ -416,10 +485,11 @@ let geo = null;
   rota();
   const chave = ls.get('bj:chave');
   if (!chave) {
-    avisar('Por enquanto o mapa mostra só os contornos. Com a chave do Google aparecem ruas, fotos e lugares.', {rotulo: 'Configurar', fazer: abrirConfig});
+    await usarMapaLivre();
+    avisar('Com a chave do Google aparecem fotos, restaurantes, lojas e serviços de cada bairro.', {rotulo: 'Configurar', fazer: abrirConfig});
     return;
   }
   try { await iniciarGoogle(chave); rota(); }
-  catch (e) { googleFalhou = true; rota(); avisar((e.message || 'Erro no Google Maps.') + ' Usando só os contornos.', {rotulo: 'Configurar', fazer: abrirConfig}); }
+  catch (e) { googleFalhou = true; await usarMapaLivre(); rota(); avisar((e.message || 'Erro no Google Maps.') + ' Usando só os contornos.', {rotulo: 'Configurar', fazer: abrirConfig}); }
 })();
 }

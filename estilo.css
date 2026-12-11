@@ -91,11 +91,19 @@ button{cursor:pointer}
 .botoes button.sec{background:var(--soft);color:var(--ink)}
 
 /* Mapa sem chave: contornos em SVG */
-#mapa svg{width:100%;height:100%;display:block}
-#mapa svg path{stroke:var(--bg);stroke-width:1;vector-effect:non-scaling-stroke;cursor:pointer}
-#mapa svg path:hover{filter:brightness(1.12)}
-#mapa svg path.sel{stroke:var(--ink);stroke-width:3}
-#mapa svg text{font-family:Inter,sans-serif;font-weight:700;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:3px;pointer-events:none;text-anchor:middle}
+#mapa > svg{width:100%;height:100%;display:block}
+#mapa > svg path{stroke:var(--bg);stroke-width:1;vector-effect:non-scaling-stroke;cursor:pointer}
+#mapa > svg path:hover{filter:brightness(1.12)}
+#mapa > svg path.sel{stroke:var(--ink);stroke-width:3}
+#mapa > svg text{font-family:Inter,sans-serif;font-weight:700;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:3px;pointer-events:none;text-anchor:middle}
+
+/* Nome do bairro sob o mouse */
+#dica{position:fixed;z-index:40;transform:translate(-50%,calc(-100% - 12px));background:#1d1a1c;color:#fff;font:600 13px/1 Inter,sans-serif;padding:7px 10px;border-radius:6px;pointer-events:none;white-space:nowrap}
+#dica[hidden]{display:none}
+.leaflet-tooltip.dicaLivre{background:#1d1a1c;color:#fff;border:0;font:600 13px/1 Inter,sans-serif;padding:7px 10px;box-shadow:none}
+.leaflet-tooltip.dicaLivre::before{border-top-color:#1d1a1c}
+.rotuloLivre span{display:inline-block;transform:translate(-50%,-50%);font:700 14px/1.1 Inter,sans-serif;color:#1d1a1c;text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 3px #fff;white-space:nowrap}
+.leaflet-container{font:inherit;background:var(--soft)}
 
 /* Rótulos sobre o Google Maps */
 .rotulo{position:absolute;transform:translate(-50%,-50%);font:600 12px/1.1 Inter,sans-serif;color:#1d1a1c;text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 3px #fff;white-space:nowrap;pointer-events:none}
