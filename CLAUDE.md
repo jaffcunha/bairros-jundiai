@@ -2,6 +2,12 @@
 
 Mapa interativo dos bairros de Jundiaí, só para uso do Jaff (celular Android e Mac). Língua: português do Brasil.
 
+## Como trabalhar com o Jaff
+
+- Quando abrir algo que depende de uma ação dele (login, página do Google Cloud, formulário), **acompanhe sozinho
+  até ele terminar** (consulte o estado em laço: saída do comando, `gcloud`, API) em vez de pedir que ele avise.
+  Ele não quer ser babá do Claude.
+
 ## Decisões (não reabrir sem o Jaff pedir)
 
 - **Web app estático** (não artifact do claude.ai: lá a página não carrega mapa, fotos nem APIs de fora).
