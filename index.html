@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bairros de Jundiaí</title>
+<meta name="description" content="Mapa interativo dos 73 bairros de Jundiaí e da Serra do Japi: toque num bairro para ver fotos, pontos, restaurantes, lojas e serviços.">
+<meta name="theme-color" content="#5b1a36">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header id="topo">
+  <a id="marca" href="#">Bairros de Jundiaí</a>
+  <form id="busca" role="search">
+    <input id="q" type="search" placeholder="Bairro, rua ou lugar" autocomplete="off" aria-label="Buscar bairro, rua ou lugar">
+  </form>
+  <button id="ondeEstou" type="button" title="Em que bairro estou?" aria-label="Em que bairro estou?">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="12" r="7.5" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+  </button>
+  <button id="abrirConfig" type="button" title="Configurações" aria-label="Configurações">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M4 6h16v2H4zm0 5h16v2H4zm0 5h16v2H4z"/></svg>
+  </button>
+</header>
+
+<main id="app">
+  <div id="mapa" aria-label="Mapa dos bairros"></div>
+  <aside id="painel">
+    <div id="aviso" hidden></div>
+    <section id="lista" aria-labelledby="tituloLista">
+      <div class="cab">
+        <h1 id="tituloLista">73 bairros e a Serra do Japi</h1>
+        <label class="ordem">Ordem
+          <select id="ordem">
+            <option value="nome">Nome</option>
+            <option value="area">Maior área</option>
+            <option value="areaMenor">Menor área</option>
+          </select>
+        </label>
+      </div>
+      <ul id="itens"></ul>
+      <p class="fonte">Limites oficiais: IBGE, Malha de Bairros do Censo 2022 (Lei Complementar 461/2008 de Jundiaí).</p>
+    </section>
+    <section id="ficha" hidden></section>
+  </aside>
+</main>
+
+<div id="config" class="modal" hidden>
+  <form id="formConfig" class="caixa">
+    <h2>Chave do Google</h2>
+    <p>Para o mapa de ruas, as fotos e os lugares, cole aqui a chave de API do Google Maps. Ela fica só neste aparelho.</p>
+    <input id="chave" type="text" autocomplete="off" spellcheck="false" placeholder="AIza…" aria-label="Chave de API do Google Maps">
+    <label class="linha">Limite de buscas por dia
+      <input id="limite" type="number" min="10" max="2000" step="10" inputmode="numeric">
+    </label>
+    <p class="uso" id="uso"></p>
+    <div class="botoes">
+      <button type="button" id="removerChave" class="sec">Remover chave</button>
+      <button type="button" id="fecharConfig" class="sec">Fechar</button>
+      <button type="submit">Salvar</button>
+    </div>
+    <p class="mini">Sem chave, o mapa mostra só os contornos dos bairros.</p>
+  </form>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

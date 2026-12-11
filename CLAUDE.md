@@ -1,0 +1,30 @@
+# bairros-jundiai
+
+Mapa interativo dos bairros de Jundiaí, só para uso do Jaff (celular Android e Mac). Língua: português do Brasil.
+
+## Decisões (não reabrir sem o Jaff pedir)
+
+- **Web app estático** (não artifact do claude.ai: lá a página não carrega mapa, fotos nem APIs de fora).
+  `index.html` + `app.js` + `estilo.css`, sem build, sem dependências de front.
+- **Google Maps JS + Places API (New) ao vivo, do navegador.** A chave fica só no `localStorage` do aparelho,
+  nunca no repo. Os termos do Google proíbem guardar conteúdo do Places (fotos, notas, avaliações): cache só em
+  memória, na sessão. Crédito do autor em cada foto.
+- **Limites oficiais:** IBGE, Malha de Bairros 2022 (LC 461/2008) = 73 bairros. O resto do município (Serra do
+  Japi) é a 74ª área, `tipo: reserva`. Nomes populares (loteamentos, "Jardim X") não viram polígonos: a busca
+  acha o lugar no Google e diz em que bairro oficial ele cai.
+- **Custo perto de zero:** busca só ao abrir bairro/aba, fotos com `loading=lazy`, limite diário na própria
+  página (`bj:limite`, padrão 150) além das cotas no Google Cloud.
+- Hospedagem gratuita.
+
+## Estrutura
+
+| Caminho | O que é |
+|---|---|
+| `scripts/preparar_bairros.py` | Gera `data/bairros.geojson` (baixa do espelho geobr no GitHub, recorta, `coverage_simplify`, vizinhos, cores). |
+| `data/bairros.geojson` | 74 áreas: `id` (slug), `nome`, `tipo` (bairro/reserva), `codigo_ibge`, `area_km2`, `rotulo` [lng,lat], `vizinhos`, `cor` (0–5). |
+| `index.html`, `estilo.css`, `app.js` | A página. Rotas por hash: `#<id do bairro>`. Sem chave: mapa em SVG. |
+
+## Pendências
+
+- População por bairro (Censo 2022, agregados por setor do IBGE) e as regiões da Prefeitura (Norte, Leste…).
+- Texto curto "Sobre o bairro" (a partir do "Conheça seu Bairro" da Prefeitura), revisado pelo Jaff.

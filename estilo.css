@@ -1,0 +1,105 @@
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#ffffff,#141113);
+  --ink:light-dark(#1d1a1c,#f3eef0);
+  --mute:light-dark(#6b6468,#a99fa4);
+  --line:light-dark(#e7e1e4,#2e282b);
+  --soft:light-dark(#f6f2f4,#1f1a1d);
+  --vinho:#5b1a36;
+  --acento:light-dark(#b0204e,#ff7aa2);
+  --topo:56px;
+}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.1;margin:0}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--acento);outline-offset:2px}
+
+#topo{position:sticky;top:0;z-index:20;height:var(--topo);display:flex;align-items:center;gap:8px;padding:0 10px;background:var(--vinho);color:#fff}
+#marca{font:700 18px/1 "Inter Tight",sans-serif;color:#fff;text-decoration:none;white-space:nowrap}
+#busca{flex:1;max-width:520px;margin-left:auto}
+#q{width:100%;height:40px;border:0;border-radius:20px;padding:0 16px;font-size:16px;background:#ffffff;color:#1d1a1c}
+#topo>button{width:44px;height:44px;border:0;border-radius:22px;background:transparent;color:#fff;display:grid;place-items:center;flex:none}
+#topo>button:hover{background:rgba(255,255,255,.14)}
+@media(max-width:520px){#marca{display:none}#busca{margin-left:0}}
+
+#app{display:grid;grid-template-rows:46vh auto}
+#mapa{position:sticky;top:var(--topo);z-index:5;height:46vh;overflow:hidden;background:var(--soft);border-bottom:1px solid var(--line)}
+#painel{padding:16px 16px 48px;background:var(--bg);position:relative;z-index:6}
+@media(min-width:900px){
+  #app{grid-template-columns:420px minmax(0,1fr);grid-template-rows:minmax(0,1fr);height:calc(100vh - var(--topo))}
+  #mapa{grid-column:2;grid-row:1;height:100%;position:relative;top:0;border:0}
+  #painel{grid-column:1;grid-row:1;overflow-y:auto;border-right:1px solid var(--line)}
+}
+
+#aviso{background:var(--soft);border-left:4px solid var(--acento);padding:10px 12px;margin-bottom:14px;font-size:15px}
+#aviso button{border:0;background:none;color:var(--acento);font-weight:600;padding:0;text-decoration:underline}
+
+.cab{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:10px;flex-wrap:wrap}
+.cab h1{font-size:24px}
+.ordem{font-size:13px;color:var(--mute);display:flex;flex-direction:column;gap:2px}
+.ordem select{height:40px;border:1px solid var(--line);border-radius:8px;background:var(--bg);padding:0 8px;font-size:16px}
+#itens{list-style:none;margin:0;padding:0}
+#itens button{width:100%;min-height:48px;display:flex;align-items:center;gap:12px;border:0;border-bottom:1px solid var(--line);background:none;text-align:left;padding:8px 4px}
+#itens button:hover{background:var(--soft)}
+#itens .nome{flex:1;font-weight:500}
+#itens .km{color:var(--mute);font-size:14px;font-variant-numeric:tabular-nums}
+.ponto{width:14px;height:14px;border-radius:4px;flex:none}
+.vazio{color:var(--mute);padding:12px 4px}
+.fonte,.mini{color:var(--mute);font-size:13px;margin-top:16px}
+
+#ficha .voltar{border:0;background:none;color:var(--acento);font-weight:600;padding:8px 0;min-height:44px}
+#ficha h2{font-size:clamp(32px,7vw,44px);margin:4px 0 6px}
+.meta{color:var(--mute);font-size:15px;margin:0 0 12px}
+.fotos{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -16px 6px;padding:0 16px 6px}
+.fotos figure{flex:none;width:min(78%,340px);margin:0;scroll-snap-align:start}
+.fotos img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;background:var(--soft)}
+.fotos figcaption{font-size:13px;color:var(--mute);margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fotos figcaption a{color:inherit}
+.fotosVazio{height:140px;border-radius:10px;background:var(--soft);display:grid;place-items:center;color:var(--mute);font-size:14px;margin-bottom:6px}
+.abas{display:flex;gap:6px;overflow-x:auto;margin:14px 0 8px;padding-bottom:2px}
+.abas button{flex:none;min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--line);background:var(--bg);font-weight:500}
+.abas button[aria-selected=true]{background:var(--vinho);border-color:var(--vinho);color:#fff}
+.lugares{list-style:none;margin:0;padding:0}
+.lugares li{border-bottom:1px solid var(--line)}
+.lugares a{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 2px;color:inherit;text-decoration:none;min-height:56px}
+.lugares a:hover{background:var(--soft)}
+.lugares .n{width:24px;height:24px;border-radius:12px;background:var(--vinho);color:#fff;font-size:13px;font-weight:600;display:grid;place-items:center}
+.lugares .t{font-weight:600;display:block}
+.lugares .s{color:var(--mute);font-size:14px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lugares .nota{font-weight:600;font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+.lugares .nota small{display:block;color:var(--mute);font-weight:400;font-size:12px}
+.estado{color:var(--mute);padding:14px 2px}
+.vizinhos{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 0}
+.vizinhos button{min-height:36px;padding:0 12px;border-radius:18px;border:1px solid var(--line);background:var(--bg);font-size:14px}
+.links{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:18px;font-size:15px}
+.links a{color:var(--acento);font-weight:600}
+#ficha h3{font-size:18px;margin-top:22px}
+
+.modal{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.45);display:grid;place-items:center;padding:16px}
+.modal[hidden]{display:none}
+.caixa{background:var(--bg);border-radius:14px;padding:20px;width:min(100%,460px);display:grid;gap:12px}
+.caixa h2{font-size:24px}
+.caixa p{margin:0}
+.caixa input{height:44px;border:1px solid var(--line);border-radius:8px;padding:0 12px;font-size:16px;background:var(--bg);width:100%}
+.caixa .linha{display:grid;gap:4px;font-size:14px;color:var(--mute)}
+.uso{font-size:14px;color:var(--mute)}
+.botoes{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
+.botoes button{min-height:44px;padding:0 16px;border-radius:22px;border:0;background:var(--vinho);color:#fff;font-weight:600}
+.botoes button.sec{background:var(--soft);color:var(--ink)}
+
+/* Mapa sem chave: contornos em SVG */
+#mapa svg{width:100%;height:100%;display:block}
+#mapa svg path{stroke:var(--bg);stroke-width:1;vector-effect:non-scaling-stroke;cursor:pointer}
+#mapa svg path:hover{filter:brightness(1.12)}
+#mapa svg path.sel{stroke:var(--ink);stroke-width:3}
+#mapa svg text{font-family:Inter,sans-serif;font-weight:700;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:3px;pointer-events:none;text-anchor:middle}
+
+/* Rótulos sobre o Google Maps */
+.rotulo{position:absolute;transform:translate(-50%,-50%);font:600 12px/1.1 Inter,sans-serif;color:#1d1a1c;text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 3px #fff;white-space:nowrap;pointer-events:none}
+.rotulos-off .rotulo{display:none}
+.rotulos-off .rotulo.sel{display:block}
+.rotulo.sel{font-size:14px;font-weight:700}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}

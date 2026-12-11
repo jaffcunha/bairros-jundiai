@@ -1,0 +1,11 @@
+{
+  "name": "Bairros de Jundiaí",
+  "short_name": "Bairros",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#5b1a36",
+  "lang": "pt-BR",
+  "icons": [{"src": "icone.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]
+}
