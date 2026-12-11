@@ -1,0 +1,3309 @@
+{
+ "aeroporto": [
+  {
+   "arquivo": "fotos/aeroporto/1.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 3",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Aeroporto,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio.jpg",
+   "titulo": "Aeroporto, Jundiaí - SP, Brazil - panoramio"
+  },
+  {
+   "arquivo": "fotos/aeroporto/2.jpg",
+   "autor": "Anderson Bueno Pereira",
+   "data": "2025-02-19",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Aeroporto_de_Jundia%C3%AD.jpg",
+   "titulo": "Aeroporto de Jundiaí"
+  },
+  {
+   "arquivo": "fotos/aeroporto/3.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Aereo_Clube_de_Jundia%C3%AD._-_panoramio.jpg",
+   "titulo": "Aereo Clube de Jundiaí. - panoramio"
+  },
+  {
+   "arquivo": "fotos/aeroporto/4.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Av._Antonio_Pincinato._-_panoramio_(4).jpg",
+   "titulo": "Av. Antonio Pincinato. - panoramio (4)"
+  },
+  {
+   "arquivo": "fotos/aeroporto/5.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Cessna._-_panoramio.jpg",
+   "titulo": "Cessna. - panoramio"
+  },
+  {
+   "arquivo": "fotos/aeroporto/6.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Cessna_Citation_Mustang._-_panoramio.jpg",
+   "titulo": "Cessna Citation Mustang. - panoramio"
+  }
+ ],
+ "agapeama": [
+  {
+   "arquivo": "fotos/agapeama/1.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jundia%C3%AD_-_SP_-_panoramio_(856).jpg",
+   "titulo": "Jundiaí - SP - panoramio (856)"
+  },
+  {
+   "arquivo": "fotos/agapeama/2.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jundia%C3%AD_-_SP_-_panoramio_(857).jpg",
+   "titulo": "Jundiaí - SP - panoramio (857)"
+  },
+  {
+   "arquivo": "fotos/agapeama/3.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:V%C3%A1rzea_Paulista_-_SP_-_panoramio_(1).jpg",
+   "titulo": "Várzea Paulista - SP - panoramio (1)"
+  },
+  {
+   "arquivo": "fotos/agapeama/4.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:V%C3%A1rzea_Paulista_-_SP_-_panoramio_(21).jpg",
+   "titulo": "Várzea Paulista - SP - panoramio (21)"
+  }
+ ],
+ "agua-doce": [
+  {
+   "arquivo": "fotos/agua-doce/1.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:V%C3%A1rzea_Paulista_-_panoramio_(13).jpg",
+   "titulo": "Várzea Paulista - panoramio (13)"
+  },
+  {
+   "arquivo": "fotos/agua-doce/2.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:V%C3%A1rzea_Paulista_-_panoramio_(14).jpg",
+   "titulo": "Várzea Paulista - panoramio (14)"
+  },
+  {
+   "arquivo": "fotos/agua-doce/3.jpg",
+   "autor": "marciosampaio",
+   "data": "2019-12-29",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=3054794068136319",
+   "titulo": "Rua do bairro"
+  },
+  {
+   "arquivo": "fotos/agua-doce/4.jpg",
+   "autor": "marciosampaio",
+   "data": "2019-12-29",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=846645185927660",
+   "titulo": "Rua do bairro"
+  }
+ ],
+ "alvorada": [
+  {
+   "arquivo": "fotos/alvorada/1.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Pista_lateral,_pr%C3%B3ximo_ao_Carrefour._-_panoramio.jpg",
+   "titulo": "Pista lateral, próximo ao Carrefour. - panoramio"
+  },
+  {
+   "arquivo": "fotos/alvorada/2.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Pista_local_pararelo_a_Rod._Anhanguera._-_panoramio.jpg",
+   "titulo": "Pista local pararelo a Rod. Anhanguera. - panoramio"
+  },
+  {
+   "arquivo": "fotos/alvorada/3.jpg",
+   "autor": "Daniel Páez",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Residencial_Alpha_III_-_Jundia%C3%AD,_Daniel_P%C3%A1ez_-_panoramio.jpg",
+   "titulo": "Residencial Alpha III - Jundiaí, Daniel Páez - panoramio"
+  },
+  {
+   "arquivo": "fotos/alvorada/4.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Rod._Anhanguera,_regi%C3%A3o_de_Jundia%C3%AD._-_panoramio.jpg",
+   "titulo": "Rod. Anhanguera, região de Jundiaí. - panoramio"
+  },
+  {
+   "arquivo": "fotos/alvorada/5.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Rodovia_Anhanguera,_Jundia%C3%AD-SP._-_panoramio.jpg",
+   "titulo": "Rodovia Anhanguera, Jundiaí-SP. - panoramio"
+  },
+  {
+   "arquivo": "fotos/alvorada/6.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 6",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jundia%C3%AD_-_SP_-_panoramio_(119).jpg",
+   "titulo": "Jundiaí - SP - panoramio (119)"
+  }
+ ],
+ "anhangabau": [
+  {
+   "arquivo": "fotos/anhangabau/1.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Al%C3%A7a_de_acesso_ao_Bairro_do_Anhangaba%C3%BA_Dez-2011._-_panoramio.jpg",
+   "titulo": "Alça de acesso ao Bairro do Anhangabaú Dez-2011. - panoramio"
+  },
+  {
+   "arquivo": "fotos/anhangabau/2.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Anhangaba%C3%BA,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio_(3).jpg",
+   "titulo": "Anhangabaú, Jundiaí - SP, Brazil - panoramio (3)"
+  },
+  {
+   "arquivo": "fotos/anhangabau/3.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Anhangaba%C3%BA,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio_(4).jpg",
+   "titulo": "Anhangabaú, Jundiaí - SP, Brazil - panoramio (4)"
+  },
+  {
+   "arquivo": "fotos/anhangabau/4.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Vista_parcial_da_pista_de_atletismo._-_panoramio.jpg",
+   "titulo": "Vista parcial da pista de atletismo. - panoramio"
+  },
+  {
+   "arquivo": "fotos/anhangabau/5.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:%C3%81rea_de_ginastica_do_Complexo_do_%22Bol%C3%A3o%22_Dr._Nicolino_de_Lucca._-_panoramio.jpg",
+   "titulo": "Área de ginastica do Complexo do \"Bolão\" Dr. Nicolino de Lucca. - panoramio"
+  },
+  {
+   "arquivo": "fotos/anhangabau/6.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Conjunto_Poliesportivo_Dr._Nicolino_de_Lucca_(%22Bol%C3%A3o%22)_-_panoramio.jpg",
+   "titulo": "Conjunto Poliesportivo Dr. Nicolino de Lucca (\"Bolão\") - panoramio"
+  }
+ ],
+ "bom-jardim": [
+  {
+   "arquivo": "fotos/bom-jardim/1.jpg",
+   "autor": "Paulo Humberto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Auto_Estrada_Bandeirantes_-_panoramio.jpg",
+   "titulo": "Auto Estrada Bandeirantes - panoramio"
+  },
+  {
+   "arquivo": "fotos/bom-jardim/2.jpg",
+   "autor": "Paulo Humberto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Rod_dos_Bandeirantes_-_panoramio_-_Paulo_Humberto_(7).jpg",
+   "titulo": "Rod dos Bandeirantes - panoramio - Paulo Humberto (7)"
+  },
+  {
+   "arquivo": "fotos/bom-jardim/3.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 8",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Itupeva_-_SP_-_panoramio_(127).jpg",
+   "titulo": "Itupeva - SP - panoramio (127)"
+  },
+  {
+   "arquivo": "fotos/bom-jardim/4.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 8",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Itupeva_-_SP_-_panoramio_(128).jpg",
+   "titulo": "Itupeva - SP - panoramio (128)"
+  },
+  {
+   "arquivo": "fotos/bom-jardim/5.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 8",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Rodovia_dos_Bandeirantes_-_SP_-_panoramio_(12).jpg",
+   "titulo": "Rodovia dos Bandeirantes - SP - panoramio (12)"
+  }
+ ],
+ "bonfiglioli": [
+  {
+   "arquivo": "fotos/bonfiglioli/1.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Condom%C3%ADnio_da_Bonfiglioli._-_panoramio.jpg",
+   "titulo": "Condomínio da Bonfiglioli. - panoramio"
+  },
+  {
+   "arquivo": "fotos/bonfiglioli/2.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 6",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Vianelo-Bonfiglioli,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio_(12).jpg",
+   "titulo": "Vianelo-Bonfiglioli, Jundiaí - SP, Brazil - panoramio (12)"
+  },
+  {
+   "arquivo": "fotos/bonfiglioli/3.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Vianelo-Bonfiglioli,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio.jpg",
+   "titulo": "Vianelo-Bonfiglioli, Jundiaí - SP, Brazil - panoramio"
+  },
+  {
+   "arquivo": "fotos/bonfiglioli/4.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Anoitecer._-_panoramio.jpg",
+   "titulo": "Anoitecer. - panoramio"
+  },
+  {
+   "arquivo": "fotos/bonfiglioli/5.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Rodovi%C3%A1ria_de_Jundia%C3%AD._-_panoramio_(1).jpg",
+   "titulo": "Rodoviária de Jundiaí. - panoramio (1)"
+  },
+  {
+   "arquivo": "fotos/bonfiglioli/6.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:O_novo_pr%C3%A9dio_da_Esta%C3%A7%C3%A3o_Rodovi%C3%A1ria_de_Jundia%C3%AD_tem_4,5_mil_m%C2%B2_de_%C3%A1rea_constru%C3%ADda_e_est%C3%A1_localizado_num_espa%C3%A7o_de_20,8_mil_m%C2%B2._-_panoramio.jpg",
+   "titulo": "O novo prédio da Estação Rodoviária de Jundiaí tem 4,5 mil m² de área construída e está localizado num espaço de 20,8 mil m². - panoramio"
+  }
+ ],
+ "campo-verde": [
+  {
+   "arquivo": "fotos/campo-verde/1.jpg",
+   "autor": "fepol",
+   "data": "2021-05-30",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=1204283963334399",
+   "titulo": "Rua do bairro"
+  },
+  {
+   "arquivo": "fotos/campo-verde/2.jpg",
+   "autor": "fepol",
+   "data": "2021-05-30",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=192243492904819",
+   "titulo": "Rua do bairro"
+  },
+  {
+   "arquivo": "fotos/campo-verde/3.jpg",
+   "autor": "fepol",
+   "data": "2021-05-30",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=488168628945870",
+   "titulo": "Rua do bairro"
+  },
+  {
+   "arquivo": "fotos/campo-verde/4.jpg",
+   "autor": "fepol",
+   "data": "2021-05-30",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=611979176447129",
+   "titulo": "Rua do bairro"
+  }
+ ],
+ "casa-branca": [
+  {
+   "arquivo": "fotos/casa-branca/1.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 3",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Casa_Branca-Setor_Industrial,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio.jpg",
+   "titulo": "Casa Branca-Setor Industrial, Jundiaí - SP, Brazil - panoramio"
+  },
+  {
+   "arquivo": "fotos/casa-branca/2.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Entorno_da_Empresa_Recall_de_Jundia%C3%AD._-_panoramio.jpg",
+   "titulo": "Entorno da Empresa Recall de Jundiaí. - panoramio"
+  },
+  {
+   "arquivo": "fotos/casa-branca/3.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Recall_Uma_empresa_especializada_no_gerenciamento_de_informa%C3%A7%C3%B5es._-_panoramio.jpg",
+   "titulo": "Recall Uma empresa especializada no gerenciamento de informações. - panoramio"
+  },
+  {
+   "arquivo": "fotos/casa-branca/4.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 7",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Rodovia_dos_Bandeirantes_-_SP_-_panoramio_(4).jpg",
+   "titulo": "Rodovia dos Bandeirantes - SP - panoramio (4)"
+  },
+  {
+   "arquivo": "fotos/casa-branca/5.jpg",
+   "autor": "Paulo Humberto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Rod_Anhanguera(SP_330)_sobre_o_Trevo_da_Rod_Marechal_Rondon(SP_300)_-_Jundia%C3%AD_SP_-_panoramio.jpg",
+   "titulo": "Rod Anhanguera(SP 330) sobre o Trevo da Rod Marechal Rondon(SP 300) - Jundiaí SP - panoramio"
+  }
+ ],
+ "castanho": [
+  {
+   "arquivo": "fotos/castanho/1.jpg",
+   "autor": "WoL4p7oR",
+   "data": "2026-11-15",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=1087262804287001",
+   "titulo": "Rua do bairro"
+  },
+  {
+   "arquivo": "fotos/castanho/2.jpg",
+   "autor": "WoL4p7oR",
+   "data": "2026-11-15",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=1178713114486689",
+   "titulo": "Rua do bairro"
+  }
+ ],
+ "caxambu": [
+  {
+   "arquivo": "fotos/caxambu/1.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Igreja_Matriz_de_Caxambu._-_panoramio.jpg",
+   "titulo": "Igreja Matriz de Caxambu. - panoramio"
+  },
+  {
+   "arquivo": "fotos/caxambu/2.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Igreja_Matriz_do_Caxambu._-_panoramio.jpg",
+   "titulo": "Igreja Matriz do Caxambu. - panoramio"
+  },
+  {
+   "arquivo": "fotos/caxambu/3.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Caxambu,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio.jpg",
+   "titulo": "Caxambu, Jundiaí - SP, Brazil - panoramio"
+  }
+ ],
+ "cecap": [
+  {
+   "arquivo": "fotos/cecap/1.jpg",
+   "autor": "marciosampaio",
+   "data": "2020-11-08",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=298254828519030",
+   "titulo": "Rua do bairro"
+  },
+  {
+   "arquivo": "fotos/cecap/2.jpg",
+   "autor": "marciosampaio",
+   "data": "2020-01-17",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=986283665335978",
+   "titulo": "Rua do bairro"
+  },
+  {
+   "arquivo": "fotos/cecap/3.jpg",
+   "autor": "marciosampaio",
+   "data": "2020-01-17",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=5319916174686757",
+   "titulo": "Rua do bairro"
+  },
+  {
+   "arquivo": "fotos/cecap/4.jpg",
+   "autor": "marciosampaio",
+   "data": "2020-01-17",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=1050552725822412",
+   "titulo": "Rua do bairro"
+  }
+ ],
+ "centro": [
+  {
+   "arquivo": "fotos/centro/1.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Centro,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio_(5).jpg",
+   "titulo": "Centro, Jundiaí - SP, Brazil - panoramio (5)"
+  },
+  {
+   "arquivo": "fotos/centro/2.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Centro,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio_(4).jpg",
+   "titulo": "Centro, Jundiaí - SP, Brazil - panoramio (4)"
+  },
+  {
+   "arquivo": "fotos/centro/3.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Centro_de_Jundia%C3%AD._-_panoramio.jpg",
+   "titulo": "Centro de Jundiaí. - panoramio"
+  },
+  {
+   "arquivo": "fotos/centro/4.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Centro_de_Jundia%C3%AD._-_panoramio_(1).jpg",
+   "titulo": "Centro de Jundiaí. - panoramio (1)"
+  },
+  {
+   "arquivo": "fotos/centro/5.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Obras_do_tuneo_que_ligar%C3%A1_centro_ao_Bairro_da_Ponte_S%C3%A3o_Jo%C3%A3o_em_execuss%C3%A3o._-_panoramio.jpg",
+   "titulo": "Obras do tuneo que ligará centro ao Bairro da Ponte São João em execussão. - panoramio"
+  },
+  {
+   "arquivo": "fotos/centro/6.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:T%C3%BAneo_Preocupada_com_o_aumento_no_volume_de_ve%C3%ADculos,_prefeitura_de_Jundia%C3%AD_j%C3%A1_iniciou_os_trabalhos_no_sistema_de_interliga%C3%A7%C3%A3o_vi%C3%A1ria_entre_o_Centro_e_a_Zona_Leste_da_cidade,_que_devem_ser_conclu%C3%ADdas_em_-_panoramio.jpg",
+   "titulo": "Túneo Preocupada com o aumento no volume de veículos, prefeitura de Jundiaí já iniciou os trabalhos no sistema de interligação viária entre o Centro e a Zona Leste da cidade, que devem ser concluídas em - panoramio"
+  }
+ ],
+ "chacara-urbana": [
+  {
+   "arquivo": "fotos/chacara-urbana/1.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Villa_Jobim_Centro_Empresarial_Ch%C3%A1cara_Urbana._-_panoramio.jpg",
+   "titulo": "Villa Jobim Centro Empresarial Chácara Urbana. - panoramio"
+  },
+  {
+   "arquivo": "fotos/chacara-urbana/2.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 4",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Av.Nove_de_Julho_Depois_de_todos_os_avisos,_peti%C3%A7%C3%B5es_e_requerimentos_enviados_%C3%A0_Prefeitura_e_%C3%A0_Caixa_Econ%C3%B4mica_Federal_(financiadora_da_obra),_e_acidentes_fatais,_finalmente_a_prefeitura_de_jundia%C3%AD_e_a_-_panoramio.jpg",
+   "titulo": "Av.Nove de Julho Depois de todos os avisos, petições e requerimentos enviados à Prefeitura e à Caixa Econômica Federal (financiadora da obra), e acidentes fatais, finalmente a prefeitura de jundiaí e a - panoramio"
+  },
+  {
+   "arquivo": "fotos/chacara-urbana/3.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 8",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Av._Nove_de_Julho_Mar_2012._-_panoramio_(2).jpg",
+   "titulo": "Av. Nove de Julho Mar 2012. - panoramio (2)"
+  },
+  {
+   "arquivo": "fotos/chacara-urbana/4.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 8",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Av._Nove_de_Julho_Mar_2012._-_panoramio_(3).jpg",
+   "titulo": "Av. Nove de Julho Mar 2012. - panoramio (3)"
+  },
+  {
+   "arquivo": "fotos/chacara-urbana/5.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 4",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Banco_do_Brasil_Empresarial._-_panoramio.jpg",
+   "titulo": "Banco do Brasil Empresarial. - panoramio"
+  },
+  {
+   "arquivo": "fotos/chacara-urbana/6.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "28 May 201",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Constru%C3%A7%C3%A3o_da_Unit_Concept,_conjuntos_comerciais,_na_Rua_Eduardo_Tomanik._-_panoramio.jpg",
+   "titulo": "Construção da Unit Concept, conjuntos comerciais, na Rua Eduardo Tomanik. - panoramio"
+  }
+ ],
+ "champirra": [
+  {
+   "arquivo": "fotos/champirra/1.jpg",
+   "autor": "marciosampaio",
+   "data": "2020-01-07",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=1918204395009536",
+   "titulo": "Rua do bairro"
+  },
+  {
+   "arquivo": "fotos/champirra/2.jpg",
+   "autor": "marciosampaio",
+   "data": "2020-01-07",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=303245858096458",
+   "titulo": "Rua do bairro"
+  },
+  {
+   "arquivo": "fotos/champirra/3.jpg",
+   "autor": "marciosampaio",
+   "data": "2020-01-07",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=131450942276355",
+   "titulo": "Rua do bairro"
+  },
+  {
+   "arquivo": "fotos/champirra/4.jpg",
+   "autor": "marciosampaio",
+   "data": "2020-01-07",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=489007279213777",
+   "titulo": "Rua do bairro"
+  }
+ ],
+ "colonia": [
+  {
+   "arquivo": "fotos/colonia/1.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Bairro_da_Col%C3%B4nia._-_panoramio.jpg",
+   "titulo": "Bairro da Colônia. - panoramio"
+  },
+  {
+   "arquivo": "fotos/colonia/2.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jundia%C3%AD,_SP,_Brazil_-_panoramio_(62).jpg",
+   "titulo": "Jundiaí, SP, Brazil - panoramio (62)"
+  },
+  {
+   "arquivo": "fotos/colonia/3.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jundia%C3%AD,_SP,_Brazil_-_panoramio_(63).jpg",
+   "titulo": "Jundiaí, SP, Brazil - panoramio (63)"
+  },
+  {
+   "arquivo": "fotos/colonia/4.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Comemorando_60_anos_(2011)_da_Institui%C3%A7%C3%A3o_da_Par%C3%B3quia_Sagrado_Cora%C3%A7%C3%A3o_de_Jesus_passou_por_uma_merecida_reforma._-_panoramio.jpg",
+   "titulo": "Comemorando 60 anos (2011) da Instituição da Paróquia Sagrado Coração de Jesus passou por uma merecida reforma. - panoramio"
+  }
+ ],
+ "cristais": [
+  {
+   "arquivo": "fotos/cristais/1.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jundia%C3%AD_-_State_of_S%C3%A3o_Paulo,_Brazil_-_panoramio_(63).jpg",
+   "titulo": "Jundiaí - State of São Paulo, Brazil - panoramio (63)"
+  },
+  {
+   "arquivo": "fotos/cristais/2.jpg",
+   "autor": "Cumbucas",
+   "data": "2020-01-11",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:In%C3%ADcio_trilha_rua_Arnold_Gut_Junior..jpg",
+   "titulo": "Início trilha rua Arnold Gut Junior."
+  },
+  {
+   "arquivo": "fotos/cristais/3.jpg",
+   "autor": "Mateus Tomé",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Rodovia_dos_Bandeirantes,amanhecer_-_panoramio.jpg",
+   "titulo": "Rodovia dos Bandeirantes,amanhecer - panoramio"
+  },
+  {
+   "arquivo": "fotos/cristais/4.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 4",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Rodovia_dos_Bandeirantes_-_SP_-_panoramio_(103).jpg",
+   "titulo": "Rodovia dos Bandeirantes - SP - panoramio (103)"
+  },
+  {
+   "arquivo": "fotos/cristais/5.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 4",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Rodovia_dos_Bandeirantes_-_SP_-_panoramio_(16).jpg",
+   "titulo": "Rodovia dos Bandeirantes - SP - panoramio (16)"
+  },
+  {
+   "arquivo": "fotos/cristais/6.jpg",
+   "autor": "Paulo Humberto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Rod_dos_Bandeirantes_-_Jundia%C3%AD-SP_-_panoramio.jpg",
+   "titulo": "Rod dos Bandeirantes - Jundiaí-SP - panoramio"
+  }
+ ],
+ "currupira": [
+  {
+   "arquivo": "fotos/currupira/1.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:V%C3%A1rios_exemplares_de_eucaliptos_d%C3%A3o_um_charme_especial_na_entrada_de_uma_propriedade_particular._-_panoramio.jpg",
+   "titulo": "Vários exemplares de eucaliptos dão um charme especial na entrada de uma propriedade particular. - panoramio"
+  },
+  {
+   "arquivo": "fotos/currupira/2.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:PQ_Corrupira_-_Jundia%C3%AD_-_SP_-_panoramio_(20).jpg",
+   "titulo": "PQ Corrupira - Jundiaí - SP - panoramio (20)"
+  },
+  {
+   "arquivo": "fotos/currupira/3.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:PQ_Corrupira_-_Jundia%C3%AD_-_SP_-_panoramio_(22).jpg",
+   "titulo": "PQ Corrupira - Jundiaí - SP - panoramio (22)"
+  }
+ ],
+ "distrito-industrial": [
+  {
+   "arquivo": "fotos/distrito-industrial/1.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Distrito_Industrial,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio.jpg",
+   "titulo": "Distrito Industrial, Jundiaí - SP, Brazil - panoramio"
+  },
+  {
+   "arquivo": "fotos/distrito-industrial/2.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Empresa_Plascar._-_panoramio.jpg",
+   "titulo": "Empresa Plascar. - panoramio"
+  },
+  {
+   "arquivo": "fotos/distrito-industrial/3.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Plascar._-_panoramio.jpg",
+   "titulo": "Plascar. - panoramio"
+  },
+  {
+   "arquivo": "fotos/distrito-industrial/4.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Com_%C3%A1rea_de_125_mil_m%C2%B2,_o_parque_se_transformou_em_%E2%80%9Ccart%C3%A3o_postal%E2%80%9D_da_regi%C3%A3o_e_j%C3%A1_atrai_a_frequ%C3%AAncia_de_centenas_de_pessoas_diariamente._O_novo_espa%C3%A7o_tem_academia,_quadra_poliesportiva,_duas_q_-_panoramio.jpg",
+   "titulo": "Com área de 125 mil m², o parque se transformou em “cartão postal” da região e já atrai a frequência de centenas de pessoas diariamente. O novo espaço tem academia, quadra poliesportiva, duas q - panoramio"
+  },
+  {
+   "arquivo": "fotos/distrito-industrial/5.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jundia%C3%AD_tem_planos_para_ter_a_maior_%C3%A1rea_verde_dentro_da_%C3%A1rea_urbana_com_a_constru%C3%A7%C3%A3o_de_parques.._-_panoramio.jpg",
+   "titulo": "Jundiaí tem planos para ter a maior área verde dentro da área urbana com a construção de parques.. - panoramio"
+  },
+  {
+   "arquivo": "fotos/distrito-industrial/6.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:O_Parque_Bot%C3%A2nico_Tulipas_recebeu_o_nome_de_Professor_Aziz_Ab%60Saber,_como_reconhecimento_pelo_seu_trabalho_em_favor_do_meio_ambiente,_principalmente_em_defesa_do_tombamento_da_Serra_do_Mar_e_da_Serra_do_Japi_-_panoramio.jpg",
+   "titulo": "O Parque Botânico Tulipas recebeu o nome de Professor Aziz Ab`Saber, como reconhecimento pelo seu trabalho em favor do meio ambiente, principalmente em defesa do tombamento da Serra do Mar e da Serra do Japi - panoramio"
+  }
+ ],
+ "eloy-chaves": [
+  {
+   "arquivo": "fotos/eloy-chaves/1.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Surgido_em_meados_da_d%C3%A9cada_de_1970,_numa_fazenda_que_pertenceu_a_Eloy_Chaves,_iniciou-se_com_a_constru%C3%A7%C3%A3o,_primeiramente,_do_Eloy_Chaves_I,_constitu%C3%ADdo_de_casas_t%C3%A9rreas_e_posteriormente_o_Eloy_Chaves_II_-_panoramio.jpg",
+   "titulo": "Surgido em meados da década de 1970, numa fazenda que pertenceu a Eloy Chaves, iniciou-se com a construção, primeiramente, do Eloy Chaves I, constituído de casas térreas e posteriormente o Eloy Chaves II - panoramio"
+  },
+  {
+   "arquivo": "fotos/eloy-chaves/2.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Parque_Bot%C3%A2nico_Eloy_Chaves._-_panoramio.jpg",
+   "titulo": "Parque Botânico Eloy Chaves. - panoramio"
+  },
+  {
+   "arquivo": "fotos/eloy-chaves/3.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:O_Parque_Bot%C3%A2nico_Eloy_Chaves,_no_bairro_hom%C3%B4nimo,_tem_um_grande_espa%C3%A7o_de_%C3%A1rea_verde_preservada,_com_41.000_m%C2%B2_e_inclui_tamb%C3%A9m_a_primeira_academia_ao_ar_livre_de_Jundia%C3%AD,_com_21_aparelhos_e_mais_de_-_panoramio.jpg",
+   "titulo": "O Parque Botânico Eloy Chaves, no bairro homônimo, tem um grande espaço de área verde preservada, com 41.000 m² e inclui também a primeira academia ao ar livre de Jundiaí, com 21 aparelhos e mais de - panoramio"
+  },
+  {
+   "arquivo": "fotos/eloy-chaves/4.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Parque_Bot%C3%A2nico_Eloy_Chaves_Vale_admirar_a_paisagem_do_lago_que_fica_ao_centro_do_parque,_rico_em_fauna_e_flora,_o_parque_Bot%C3%A2nico_constitui_%C3%B3tima_op%C3%A7%C3%A3o_de_lazer_para_a_fam%C3%ADlia._-_panoramio.jpg",
+   "titulo": "Parque Botânico Eloy Chaves Vale admirar a paisagem do lago que fica ao centro do parque, rico em fauna e flora, o parque Botânico constitui ótima opção de lazer para a família. - panoramio"
+  },
+  {
+   "arquivo": "fotos/eloy-chaves/5.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 8",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Eloy_Chaves_-_Jundiai_-_panoramio_(5).jpg",
+   "titulo": "Eloy Chaves - Jundiai - panoramio (5)"
+  },
+  {
+   "arquivo": "fotos/eloy-chaves/6.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 8",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Parque_Eloy_Chaves,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio.jpg",
+   "titulo": "Parque Eloy Chaves, Jundiaí - SP, Brazil - panoramio"
+  }
+ ],
+ "engordadouro": [
+  {
+   "arquivo": "fotos/engordadouro/1.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Engordadouro,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio_(2).jpg",
+   "titulo": "Engordadouro, Jundiaí - SP, Brazil - panoramio (2)"
+  },
+  {
+   "arquivo": "fotos/engordadouro/2.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Outdoor_publicit%C3%A1riop_do_Resort_-santa_Angela._-_panoramio.jpg",
+   "titulo": "Outdoor publicitáriop do Resort -santa Angela. - panoramio"
+  },
+  {
+   "arquivo": "fotos/engordadouro/3.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Vista_parcila_da_Serra_do_Japi._-_panoramio.jpg",
+   "titulo": "Vista parcila da Serra do Japi. - panoramio"
+  },
+  {
+   "arquivo": "fotos/engordadouro/4.jpg",
+   "autor": "Fernando Cesar Nox from Jundiaí, Brasil",
+   "data": "2017-03-21",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY 2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:File_by_Fernando_Cesar_Nox_010.jpeg",
+   "titulo": "File by Fernando Cesar Nox 010"
+  },
+  {
+   "arquivo": "fotos/engordadouro/5.jpg",
+   "autor": "Cesar I. Martins from Jundiai, Brazil",
+   "data": "2012-03-10",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY 2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Torta_de_limao_-_lemon_pie_(6974353531).jpg",
+   "titulo": "Torta de limao - lemon pie (6974353531)"
+  }
+ ],
+ "ermida": [
+  {
+   "arquivo": "fotos/ermida/1.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Entorno_da_Fazenda_Ermida._-_panoramio.jpg",
+   "titulo": "Entorno da Fazenda Ermida. - panoramio"
+  },
+  {
+   "arquivo": "fotos/ermida/2.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jardim_Ermida_I,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio.jpg",
+   "titulo": "Jardim Ermida I, Jundiaí - SP, Brazil - panoramio"
+  },
+  {
+   "arquivo": "fotos/ermida/3.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Av._Antonio_Pincinato._-_panoramio_(1).jpg",
+   "titulo": "Av. Antonio Pincinato. - panoramio (1)"
+  },
+  {
+   "arquivo": "fotos/ermida/4.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Av._Antonio_Pincinato._-_panoramio_(2).jpg",
+   "titulo": "Av. Antonio Pincinato. - panoramio (2)"
+  },
+  {
+   "arquivo": "fotos/ermida/5.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Av_Antonio_Pincinato._-_panoramio.jpg",
+   "titulo": "Av Antonio Pincinato. - panoramio"
+  },
+  {
+   "arquivo": "fotos/ermida/6.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Ser%C3%A1_que_o_Brasil_tem_mem%C3%B3ria_-_panoramio.jpg",
+   "titulo": "Será que o Brasil tem memória - panoramio"
+  }
+ ],
+ "fazenda-conceicao": [
+  {
+   "arquivo": "fotos/fazenda-conceicao/1.jpg",
+   "autor": "Suellen Cristina Oliveira dos Santos",
+   "data": "2017-08-27",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jundia%C3%AD.jpg",
+   "titulo": "Jundiaí"
+  },
+  {
+   "arquivo": "fotos/fazenda-conceicao/2.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 9",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Fazenda_em_Jundiai_-_panoramio_(13).jpg",
+   "titulo": "Fazenda em Jundiai - panoramio (13)"
+  },
+  {
+   "arquivo": "fotos/fazenda-conceicao/3.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 9",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Fazenda_em_Jundiai_-_panoramio_(16).jpg",
+   "titulo": "Fazenda em Jundiai - panoramio (16)"
+  },
+  {
+   "arquivo": "fotos/fazenda-conceicao/4.jpg",
+   "autor": "Noel Portugal from São Paulo, Brazil",
+   "data": "2016-02-09",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY 2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Invisible_Spider_(24652308180).jpg",
+   "titulo": "Invisible Spider (24652308180)"
+  },
+  {
+   "arquivo": "fotos/fazenda-conceicao/5.jpg",
+   "autor": "Noel Portugal from São Paulo, Brazil",
+   "data": "2016-02-07",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY 2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Golden_mosquito_(24288589433).jpg",
+   "titulo": "Golden mosquito (24288589433)"
+  }
+ ],
+ "fazenda-grande": [
+  {
+   "arquivo": "fotos/fazenda-grande/1.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 3",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jundia%C3%AD,_SP,_Brazil_-_panoramio_(22).jpg",
+   "titulo": "Jundiaí, SP, Brazil - panoramio (22)"
+  },
+  {
+   "arquivo": "fotos/fazenda-grande/2.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Itupeva_-_SP_-_panoramio_(2920).jpg",
+   "titulo": "Itupeva - SP - panoramio (2920)"
+  },
+  {
+   "arquivo": "fotos/fazenda-grande/3.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Itupeva_-_SP_-_panoramio_(2922).jpg",
+   "titulo": "Itupeva - SP - panoramio (2922)"
+  }
+ ],
+ "fernandes": [
+  {
+   "arquivo": "fotos/fernandes/1.jpg",
+   "autor": "marciosampaio",
+   "data": "2020-01-06",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=1179723039135428",
+   "titulo": "Rua do bairro"
+  },
+  {
+   "arquivo": "fotos/fernandes/2.jpg",
+   "autor": "marciosampaio",
+   "data": "2020-01-06",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=309890257339673",
+   "titulo": "Rua do bairro"
+  },
+  {
+   "arquivo": "fotos/fernandes/3.jpg",
+   "autor": "marciosampaio",
+   "data": "2020-01-06",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=208585320892218",
+   "titulo": "Rua do bairro"
+  },
+  {
+   "arquivo": "fotos/fernandes/4.jpg",
+   "autor": "marciosampaio",
+   "data": "2020-01-06",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=313221270422395",
+   "titulo": "Rua do bairro"
+  }
+ ],
+ "gramadao": [
+  {
+   "arquivo": "fotos/gramadao/1.jpg",
+   "autor": "Fernando Druziani",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Gramad%C3%A3o,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio.jpg",
+   "titulo": "Gramadão, Jundiaí - SP, Brazil - panoramio"
+  },
+  {
+   "arquivo": "fotos/gramadao/2.jpg",
+   "autor": "Fabiano Linhares",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Gramad%C3%A3o,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio_(1).jpg",
+   "titulo": "Gramadão, Jundiaí - SP, Brazil - panoramio (1)"
+  },
+  {
+   "arquivo": "fotos/gramadao/3.jpg",
+   "autor": "Fernando Druziani",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jardim_Samambaia,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio.jpg",
+   "titulo": "Jardim Samambaia, Jundiaí - SP, Brazil - panoramio"
+  },
+  {
+   "arquivo": "fotos/gramadao/4.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 9",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Itupeva_-_SP_-_panoramio_(2803).jpg",
+   "titulo": "Itupeva - SP - panoramio (2803)"
+  },
+  {
+   "arquivo": "fotos/gramadao/5.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 9",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Itupeva_-_SP_-_panoramio_(2804).jpg",
+   "titulo": "Itupeva - SP - panoramio (2804)"
+  },
+  {
+   "arquivo": "fotos/gramadao/6.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 7",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Rodovia_dos_Bandeirantes_-_SP_-_panoramio_(5).jpg",
+   "titulo": "Rodovia dos Bandeirantes - SP - panoramio (5)"
+  }
+ ],
+ "horto-florestal": [
+  {
+   "arquivo": "fotos/horto-florestal/1.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Horto_Florestal._-_panoramio.jpg",
+   "titulo": "Horto Florestal. - panoramio"
+  },
+  {
+   "arquivo": "fotos/horto-florestal/2.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Horto_Florestal_Mar_2012._-_panoramio.jpg",
+   "titulo": "Horto Florestal Mar 2012. - panoramio"
+  },
+  {
+   "arquivo": "fotos/horto-florestal/3.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Horto_Florestal,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio.jpg",
+   "titulo": "Horto Florestal, Jundiaí - SP, Brazil - panoramio"
+  },
+  {
+   "arquivo": "fotos/horto-florestal/4.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 6",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Horto_Florestal,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio_(3).jpg",
+   "titulo": "Horto Florestal, Jundiaí - SP, Brazil - panoramio (3)"
+  },
+  {
+   "arquivo": "fotos/horto-florestal/5.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Av._Alberto_Rodrigues_de_Oliveira_Horto_Florestal._-_panoramio.jpg",
+   "titulo": "Av. Alberto Rodrigues de Oliveira Horto Florestal. - panoramio"
+  },
+  {
+   "arquivo": "fotos/horto-florestal/6.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Pra%C3%A7a_Fam%C3%ADlia_Messina_Horto_Florestal._-_panoramio.jpg",
+   "titulo": "Praça Família Messina Horto Florestal. - panoramio"
+  }
+ ],
+ "hortolandia": [
+  {
+   "arquivo": "fotos/hortolandia/1.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 9",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Av._Alexandre_Ludk,_Terminal_de_Hortol%C3%A2ndia._-_panoramio.jpg",
+   "titulo": "Av. Alexandre Ludk, Terminal de Hortolândia. - panoramio"
+  },
+  {
+   "arquivo": "fotos/hortolandia/2.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Estrada_%C3%A0s_margens_do_Rio_Jundia%C3%AD,_Vila_Hortol%C3%A2ndia_Mar%C3%A7o_2012._-_panoramio.jpg",
+   "titulo": "Estrada às margens do Rio Jundiaí, Vila Hortolândia Março 2012. - panoramio"
+  },
+  {
+   "arquivo": "fotos/hortolandia/3.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Vila_Hortol%C3%A2ndia,_Jundia%C3%AD._-_panoramio.jpg",
+   "titulo": "Vila Hortolândia, Jundiaí. - panoramio"
+  },
+  {
+   "arquivo": "fotos/hortolandia/4.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Estrada_%C3%A0s_margens_do_Rio_Jundia%C3%AD_Mar%C3%A7o_2012._-_panoramio_(1).jpg",
+   "titulo": "Estrada às margens do Rio Jundiaí Março 2012. - panoramio (1)"
+  },
+  {
+   "arquivo": "fotos/hortolandia/5.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jundia%C3%AD_cresce_na_vertical_Mar%C3%A7o_2012._-_panoramio_(1).jpg",
+   "titulo": "Jundiaí cresce na vertical Março 2012. - panoramio (1)"
+  },
+  {
+   "arquivo": "fotos/hortolandia/6.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Mangueira_%C3%A0s_margens_do_Rio_jundia%C3%AD_Mar%C3%A7o_2012._-_panoramio.jpg",
+   "titulo": "Mangueira às margens do Rio jundiaí Março 2012. - panoramio"
+  }
+ ],
+ "ivoturucaia": [
+  {
+   "arquivo": "fotos/ivoturucaia/1.jpg",
+   "autor": "Fabiano Linhares",
+   "data": "Taken on 4",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Ivoturucaia,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio.jpg",
+   "titulo": "Ivoturucaia, Jundiaí - SP, Brazil - panoramio"
+  },
+  {
+   "arquivo": "fotos/ivoturucaia/2.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jundia%C3%AD_-_SP_-_panoramio_(967).jpg",
+   "titulo": "Jundiaí - SP - panoramio (967)"
+  },
+  {
+   "arquivo": "fotos/ivoturucaia/3.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jundia%C3%AD_-_SP_-_panoramio_(969).jpg",
+   "titulo": "Jundiaí - SP - panoramio (969)"
+  }
+ ],
+ "jardim-botanico": [
+  {
+   "arquivo": "fotos/jardim-botanico/1.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 3",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jardim_Bot%C3%A2nico._-_panoramio_(23).jpg",
+   "titulo": "Jardim Botânico. - panoramio (23)"
+  },
+  {
+   "arquivo": "fotos/jardim-botanico/2.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 3",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jardim_Bot%C3%A2nico_Folhagens_-_panoramio.jpg",
+   "titulo": "Jardim Botânico Folhagens - panoramio"
+  },
+  {
+   "arquivo": "fotos/jardim-botanico/3.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 3",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jardim_Jardim_Bot%C3%A2nico._-_panoramio.jpg",
+   "titulo": "Jardim Jardim Botânico. - panoramio"
+  },
+  {
+   "arquivo": "fotos/jardim-botanico/4.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 3",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Lagartixa_Jardim_Bot%C3%A2nico._-_panoramio.jpg",
+   "titulo": "Lagartixa Jardim Botânico. - panoramio"
+  },
+  {
+   "arquivo": "fotos/jardim-botanico/5.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 3",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Lagartixa_Jardim_Bot%C3%A2nico._-_panoramio_(1).jpg",
+   "titulo": "Lagartixa Jardim Botânico. - panoramio (1)"
+  },
+  {
+   "arquivo": "fotos/jardim-botanico/6.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 3",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Fl%C3%B4res_do_Jardim_Bot%C3%A2nico._-_panoramio.jpg",
+   "titulo": "Flôres do Jardim Botânico. - panoramio"
+  }
+ ],
+ "jardim-do-lago": [
+  {
+   "arquivo": "fotos/jardim-do-lago/1.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jardim_do_Lago,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio.jpg",
+   "titulo": "Jardim do Lago, Jundiaí - SP, Brazil - panoramio"
+  },
+  {
+   "arquivo": "fotos/jardim-do-lago/2.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jardim_do_Lago,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio_(1).jpg",
+   "titulo": "Jardim do Lago, Jundiaí - SP, Brazil - panoramio (1)"
+  },
+  {
+   "arquivo": "fotos/jardim-do-lago/3.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jundia%C3%AD_-_SP_-_panoramio_(895).jpg",
+   "titulo": "Jundiaí - SP - panoramio (895)"
+  },
+  {
+   "arquivo": "fotos/jardim-do-lago/4.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jundia%C3%AD_-_SP_-_panoramio_(896).jpg",
+   "titulo": "Jundiaí - SP - panoramio (896)"
+  },
+  {
+   "arquivo": "fotos/jardim-do-lago/5.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:V%C3%A1rzea_Paulista_-_SP_-_panoramio_(25).jpg",
+   "titulo": "Várzea Paulista - SP - panoramio (25)"
+  },
+  {
+   "arquivo": "fotos/jardim-do-lago/6.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:V%C3%A1rzea_Paulista_-_SP_-_panoramio_(28).jpg",
+   "titulo": "Várzea Paulista - SP - panoramio (28)"
+  }
+ ],
+ "jardim-pacaembu": [
+  {
+   "arquivo": "fotos/jardim-pacaembu/1.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 4",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jardim_Pacaembu,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio_(2).jpg",
+   "titulo": "Jardim Pacaembu, Jundiaí - SP, Brazil - panoramio (2)"
+  },
+  {
+   "arquivo": "fotos/jardim-pacaembu/2.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 4",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jardim_Pacaembu,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio_(6).jpg",
+   "titulo": "Jardim Pacaembu, Jundiaí - SP, Brazil - panoramio (6)"
+  },
+  {
+   "arquivo": "fotos/jardim-pacaembu/3.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Pra%C3%A7a_de_lazer_parcialmente_destruido_pelos_v%C3%A1ndalos_Abril_2010._-_panoramio.jpg",
+   "titulo": "Praça de lazer parcialmente destruido pelos vándalos Abril 2010. - panoramio"
+  },
+  {
+   "arquivo": "fotos/jardim-pacaembu/4.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_Dr._Jaime_Cintra._-_panoramio.jpg",
+   "titulo": "Estádio Dr. Jaime Cintra. - panoramio"
+  },
+  {
+   "arquivo": "fotos/jardim-pacaembu/5.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 4",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jundia%C3%AD,_SP,_Brazil_-_panoramio_(150).jpg",
+   "titulo": "Jundiaí, SP, Brazil - panoramio (150)"
+  },
+  {
+   "arquivo": "fotos/jardim-pacaembu/6.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Av._dos_imigrantes_Italianos._-_panoramio.jpg",
+   "titulo": "Av. dos imigrantes Italianos. - panoramio"
+  }
+ ],
+ "jundiai-mirim": [
+  {
+   "arquivo": "fotos/jundiai-mirim/1.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Cintur%C3%A3o_verde_Jundia%C3%AD_Mirim._-_panoramio.jpg",
+   "titulo": "Cinturão verde Jundiaí Mirim. - panoramio"
+  },
+  {
+   "arquivo": "fotos/jundiai-mirim/2.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Constru%C3%A7%C3%A3o_do_tr%C3%AAvo_da_Rod._Eng._Const%C3%A2ncio_Cintra_Caxamb%C3%BA-Jundia%C3%AD_Mirim._-_panoramio.jpg",
+   "titulo": "Construção do trêvo da Rod. Eng. Constâncio Cintra Caxambú-Jundiaí Mirim. - panoramio"
+  },
+  {
+   "arquivo": "fotos/jundiai-mirim/3.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Igreja_Nossa_Senhora_do_Carmo_Jundia%C3%AD_Mirim._-_panoramio.jpg",
+   "titulo": "Igreja Nossa Senhora do Carmo Jundiaí Mirim. - panoramio"
+  },
+  {
+   "arquivo": "fotos/jundiai-mirim/4.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Novo_tra%C3%A7ado_do_tr%C3%AAvo_Caxamb%C3%BA-Jundia%C3%AD_Mirim_passa_por_processo_de_intenso_composi%C3%A7%C3%A3o_das_obras._-_panoramio.jpg",
+   "titulo": "Novo traçado do trêvo Caxambú-Jundiaí Mirim passa por processo de intenso composição das obras. - panoramio"
+  },
+  {
+   "arquivo": "fotos/jundiai-mirim/5.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Obras_do_novo_tr%C3%AAvo_da_Rod._Eng._Const%C3%A2ncio_Cintra_Km_67_Trecho_de_acesso_ao_bairros_Jundia%C3%AD_Mirim_e_Caxamb%C3%BA._-_panoramio.jpg",
+   "titulo": "Obras do novo trêvo da Rod. Eng. Constâncio Cintra Km 67 Trecho de acesso ao bairros Jundiaí Mirim e Caxambú. - panoramio"
+  },
+  {
+   "arquivo": "fotos/jundiai-mirim/6.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 7",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Obras_em_torno_do_trevo_do_Caxambu_no_KM_67_da_SP-360_est%C3%A3o_quase_concluidas_._Um_anseio_da_popula%C3%A7%C3%A3o_local_e_regi%C3%B5es_vizinhas._-_panoramio.jpg",
+   "titulo": "Obras em torno do trevo do Caxambu no KM 67 da SP-360 estão quase concluidas . Um anseio da população local e regiões vizinhas. - panoramio"
+  }
+ ],
+ "malota": [
+  {
+   "arquivo": "fotos/malota/1.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Malota,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio.jpg",
+   "titulo": "Malota, Jundiaí - SP, Brazil - panoramio"
+  },
+  {
+   "arquivo": "fotos/malota/2.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jundia%C3%AD,_SP,_Brazil_-_panoramio_(85).jpg",
+   "titulo": "Jundiaí, SP, Brazil - panoramio (85)"
+  },
+  {
+   "arquivo": "fotos/malota/3.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jundia%C3%AD,_SP,_Brazil_-_panoramio_(86).jpg",
+   "titulo": "Jundiaí, SP, Brazil - panoramio (86)"
+  },
+  {
+   "arquivo": "fotos/malota/4.jpg",
+   "autor": "enioprado",
+   "data": "Taken on 8",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Rodovia_dos_Bandeirantes_-_panoramio_(2).jpg",
+   "titulo": "Rodovia dos Bandeirantes - panoramio (2)"
+  },
+  {
+   "arquivo": "fotos/malota/5.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 7",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Rodovia_dos_Bandeirantes_-_SP_-_panoramio_(3).jpg",
+   "titulo": "Rodovia dos Bandeirantes - SP - panoramio (3)"
+  }
+ ],
+ "marco-leite": [
+  {
+   "arquivo": "fotos/marco-leite/1.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Estrada_Municipal_de_Marco_Leite._-_panoramio.jpg",
+   "titulo": "Estrada Municipal de Marco Leite. - panoramio"
+  },
+  {
+   "arquivo": "fotos/marco-leite/2.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Vista_Parcial_de_Jundia%C3%AD,_visto_da_Estrada_Marco_Leite_Mar_2012._-_panoramio.jpg",
+   "titulo": "Vista Parcial de Jundiaí, visto da Estrada Marco Leite Mar 2012. - panoramio"
+  },
+  {
+   "arquivo": "fotos/marco-leite/3.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Marco_Leite,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio.jpg",
+   "titulo": "Marco Leite, Jundiaí - SP, Brazil - panoramio"
+  },
+  {
+   "arquivo": "fotos/marco-leite/4.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 5",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Marco_Leite,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio_(3).jpg",
+   "titulo": "Marco Leite, Jundiaí - SP, Brazil - panoramio (3)"
+  },
+  {
+   "arquivo": "fotos/marco-leite/5.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 3",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Estrada_do_Marco_Leite._-_panoramio.jpg",
+   "titulo": "Estrada do Marco Leite. - panoramio"
+  },
+  {
+   "arquivo": "fotos/marco-leite/6.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 3",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:%C3%81rvore_na_estrada_do_Marco_leite._-_panoramio.jpg",
+   "titulo": "Árvore na estrada do Marco leite. - panoramio"
+  }
+ ],
+ "maringa": [
+  {
+   "arquivo": "fotos/maringa/1.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Vila_Maringa,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio.jpg",
+   "titulo": "Vila Maringa, Jundiaí - SP, Brazil - panoramio"
+  },
+  {
+   "arquivo": "fotos/maringa/2.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Vila_Maringa,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio_(10).jpg",
+   "titulo": "Vila Maringa, Jundiaí - SP, Brazil - panoramio (10)"
+  },
+  {
+   "arquivo": "fotos/maringa/3.jpg",
+   "autor": "Ivan Machado",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Avenida_Clemente_Rosa_-_Vila_Comercial_-_panoramio.jpg",
+   "titulo": "Avenida Clemente Rosa - Vila Comercial - panoramio"
+  },
+  {
+   "arquivo": "fotos/maringa/4.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jundia%C3%AD_-_SP_-_panoramio_(440).jpg",
+   "titulo": "Jundiaí - SP - panoramio (440)"
+  },
+  {
+   "arquivo": "fotos/maringa/5.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jundia%C3%AD_-_SP_-_panoramio_(442).jpg",
+   "titulo": "Jundiaí - SP - panoramio (442)"
+  },
+  {
+   "arquivo": "fotos/maringa/6.jpg",
+   "autor": "Paulo Humberto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Graal_-_Rod_dos_Bandeirantes_-_panoramio_-_Paulo_Humberto.jpg",
+   "titulo": "Graal - Rod dos Bandeirantes - panoramio - Paulo Humberto"
+  }
+ ],
+ "mato-dentro": [
+  {
+   "arquivo": "fotos/mato-dentro/1.jpg",
+   "autor": "playfulbr",
+   "data": "2023-02-05",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=2203624583157980",
+   "titulo": "Rua do bairro"
+  },
+  {
+   "arquivo": "fotos/mato-dentro/2.jpg",
+   "autor": "playfulbr",
+   "data": "2023-02-05",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=881861826368092",
+   "titulo": "Rua do bairro"
+  },
+  {
+   "arquivo": "fotos/mato-dentro/3.jpg",
+   "autor": "playfulbr",
+   "data": "2023-02-05",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=587671582826057",
+   "titulo": "Rua do bairro"
+  },
+  {
+   "arquivo": "fotos/mato-dentro/4.jpg",
+   "autor": "playfulbr",
+   "data": "2023-02-05",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=726721122502417",
+   "titulo": "Rua do bairro"
+  }
+ ],
+ "medeiros": [
+  {
+   "arquivo": "fotos/medeiros/1.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 3",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Itupeva_-_SP_-_panoramio_(3087).jpg",
+   "titulo": "Itupeva - SP - panoramio (3087)"
+  },
+  {
+   "arquivo": "fotos/medeiros/2.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 3",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Itupeva_-_SP_-_panoramio_(3088).jpg",
+   "titulo": "Itupeva - SP - panoramio (3088)"
+  },
+  {
+   "arquivo": "fotos/medeiros/3.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jundia%C3%AD_-_SP_-_panoramio_(264).jpg",
+   "titulo": "Jundiaí - SP - panoramio (264)"
+  },
+  {
+   "arquivo": "fotos/medeiros/4.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jundia%C3%AD_-_SP_-_panoramio_(286).jpg",
+   "titulo": "Jundiaí - SP - panoramio (286)"
+  },
+  {
+   "arquivo": "fotos/medeiros/5.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Pesqueiro_-_Jundiai_-_SP_-_panoramio.jpg",
+   "titulo": "Pesqueiro - Jundiai - SP - panoramio"
+  },
+  {
+   "arquivo": "fotos/medeiros/6.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 6",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Arealva_-_SP_-_panoramio_(2).jpg",
+   "titulo": "Arealva - SP - panoramio (2)"
+  }
+ ],
+ "moises": [
+  {
+   "arquivo": "fotos/moises/1.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 5",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jardim_Samambaia,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio_(2).jpg",
+   "titulo": "Jardim Samambaia, Jundiaí - SP, Brazil - panoramio (2)"
+  },
+  {
+   "arquivo": "fotos/moises/2.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Trecho_do_tr%C3%AAvo_da_Av._Jundia%C3%AD._-_panoramio.jpg",
+   "titulo": "Trecho do trêvo da Av. Jundiaí. - panoramio"
+  },
+  {
+   "arquivo": "fotos/moises/3.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Rod._Anhanguera_-_panoramio.jpg",
+   "titulo": "Rod. Anhanguera - panoramio"
+  },
+  {
+   "arquivo": "fotos/moises/4.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Rod._Anhanguera_-_panoramio_(1).jpg",
+   "titulo": "Rod. Anhanguera - panoramio (1)"
+  }
+ ],
+ "nambi": [
+  {
+   "arquivo": "fotos/nambi/1.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Vila_Nambi,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio_(6).jpg",
+   "titulo": "Vila Nambi, Jundiaí - SP, Brazil - panoramio (6)"
+  },
+  {
+   "arquivo": "fotos/nambi/2.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Vila_Nambi,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio_(1).jpg",
+   "titulo": "Vila Nambi, Jundiaí - SP, Brazil - panoramio (1)"
+  },
+  {
+   "arquivo": "fotos/nambi/3.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 5",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:In%C3%ADcio_da_Av._Bento_do_Amaral_Gurgel,_Vila_Nambi._-_panoramio.jpg",
+   "titulo": "Início da Av. Bento do Amaral Gurgel, Vila Nambi. - panoramio"
+  },
+  {
+   "arquivo": "fotos/nambi/4.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Vista_parcial_da_Vila_Nambi_Abril_2010._-_panoramio.jpg",
+   "titulo": "Vista parcial da Vila Nambi Abril 2010. - panoramio"
+  },
+  {
+   "arquivo": "fotos/nambi/5.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 5",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Av._Ant%C3%B4nio_Frederico_Ozanan,_altura_do_n_7340._-_panoramio.jpg",
+   "titulo": "Av. Antônio Frederico Ozanan, altura do n 7340. - panoramio"
+  },
+  {
+   "arquivo": "fotos/nambi/6.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 5",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Constru%C3%A7%C3%A3o_da_Ponte_sobre_o_Rio_Jundia%C3%AD_para_op%C3%A7%C3%A3o_de_retorno._-_panoramio.jpg",
+   "titulo": "Construção da Ponte sobre o Rio Jundiaí para opção de retorno. - panoramio"
+  }
+ ],
+ "nova-odessa": [
+  {
+   "arquivo": "fotos/nova-odessa/1.jpg",
+   "autor": "fepol",
+   "data": "2021-05-30",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=553651039353391",
+   "titulo": "Rua do bairro"
+  },
+  {
+   "arquivo": "fotos/nova-odessa/2.jpg",
+   "autor": "fepol",
+   "data": "2021-05-30",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=2950372451958900",
+   "titulo": "Rua do bairro"
+  },
+  {
+   "arquivo": "fotos/nova-odessa/3.jpg",
+   "autor": "fepol",
+   "data": "2021-05-30",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=1135208880319764",
+   "titulo": "Rua do bairro"
+  }
+ ],
+ "novo-horizonte": [
+  {
+   "arquivo": "fotos/novo-horizonte/1.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:V%C3%A1rzea_Paulista_-_panoramio_(20).jpg",
+   "titulo": "Várzea Paulista - panoramio (20)"
+  },
+  {
+   "arquivo": "fotos/novo-horizonte/2.jpg",
+   "autor": "marciosampaio",
+   "data": "2020-11-10",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=213444900342672",
+   "titulo": "Rua do bairro"
+  },
+  {
+   "arquivo": "fotos/novo-horizonte/3.jpg",
+   "autor": "marciosampaio",
+   "data": "2020-11-10",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=877613826129532",
+   "titulo": "Rua do bairro"
+  },
+  {
+   "arquivo": "fotos/novo-horizonte/4.jpg",
+   "autor": "marciosampaio",
+   "data": "2020-01-02",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=306216057644025",
+   "titulo": "Rua do bairro"
+  }
+ ],
+ "parque-centenario": [
+  {
+   "arquivo": "fotos/parque-centenario/1.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "21 May 201",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Parque_Centen%C3%A1rio_altura_do_Clube_Enjoy_Tennis._-_panoramio.jpg",
+   "titulo": "Parque Centenário altura do Clube Enjoy Tennis. - panoramio"
+  },
+  {
+   "arquivo": "fotos/parque-centenario/2.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Regi%C3%A3o_do_Parque_Centen%C3%A1rio._-_panoramio.jpg",
+   "titulo": "Região do Parque Centenário. - panoramio"
+  },
+  {
+   "arquivo": "fotos/parque-centenario/3.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Pinheiro._-_panoramio.jpg",
+   "titulo": "Pinheiro. - panoramio"
+  },
+  {
+   "arquivo": "fotos/parque-centenario/4.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Pinheiros_-_Out_2011._-_panoramio.jpg",
+   "titulo": "Pinheiros - Out 2011. - panoramio"
+  },
+  {
+   "arquivo": "fotos/parque-centenario/5.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Pinheiros_bra%C3%A7o_da_represa_do_DAE_Out_2011._-_panoramio.jpg",
+   "titulo": "Pinheiros braço da represa do DAE Out 2011. - panoramio"
+  },
+  {
+   "arquivo": "fotos/parque-centenario/6.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Academia_Enjoy_Tennis_tem_toda_a_infra-estrutura_necess%C3%A1ria_para_promover_torneios_e_grandes_eventos._Para_isso,_possui_dois_estacionamentos,o_superior_com_capacidade_para_40_carros_e_o_inferior_com_capacidade_-_panoramio.jpg",
+   "titulo": "Academia Enjoy Tennis tem toda a infra-estrutura necessária para promover torneios e grandes eventos. Para isso, possui dois estacionamentos,o superior com capacidade para 40 carros e o inferior com capacidade - panoramio"
+  }
+ ],
+ "parque-industrial": [
+  {
+   "arquivo": "fotos/parque-industrial/1.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 3",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jundia%C3%AD,_SP,_Brazil_-_panoramio_(21).jpg",
+   "titulo": "Jundiaí, SP, Brazil - panoramio (21)"
+  },
+  {
+   "arquivo": "fotos/parque-industrial/2.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 3",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jundia%C3%AD,_SP,_Brazil_-_panoramio_(23).jpg",
+   "titulo": "Jundiaí, SP, Brazil - panoramio (23)"
+  },
+  {
+   "arquivo": "fotos/parque-industrial/3.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 3",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Itupeva_-_SP_-_panoramio_(3086).jpg",
+   "titulo": "Itupeva - SP - panoramio (3086)"
+  },
+  {
+   "arquivo": "fotos/parque-industrial/4.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 3",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Itupeva_-_SP_-_panoramio_(3089).jpg",
+   "titulo": "Itupeva - SP - panoramio (3089)"
+  },
+  {
+   "arquivo": "fotos/parque-industrial/5.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jundiai_-_panoramio_(18).jpg",
+   "titulo": "Jundiai - panoramio (18)"
+  },
+  {
+   "arquivo": "fotos/parque-industrial/6.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jundia%C3%AD_-_SP_-_panoramio_(482).jpg",
+   "titulo": "Jundiaí - SP - panoramio (482)"
+  }
+ ],
+ "pinheirinho": [
+  {
+   "arquivo": "fotos/pinheirinho/1.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 3",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Pinheirinho-Represa,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio.jpg",
+   "titulo": "Pinheirinho-Represa, Jundiaí - SP, Brazil - panoramio"
+  },
+  {
+   "arquivo": "fotos/pinheirinho/2.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Pinheirinho-Represa,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio_(1).jpg",
+   "titulo": "Pinheirinho-Represa, Jundiaí - SP, Brazil - panoramio (1)"
+  },
+  {
+   "arquivo": "fotos/pinheirinho/3.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 3",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:O_entardecer._-_panoramio.jpg",
+   "titulo": "O entardecer. - panoramio"
+  },
+  {
+   "arquivo": "fotos/pinheirinho/4.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 3",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Parque_da_Cidade._-_panoramio_(28).jpg",
+   "titulo": "Parque da Cidade. - panoramio (28)"
+  },
+  {
+   "arquivo": "fotos/pinheirinho/5.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 3",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:P%C3%A1ssaro_no_Parque._-_panoramio.jpg",
+   "titulo": "Pássaro no Parque. - panoramio"
+  },
+  {
+   "arquivo": "fotos/pinheirinho/6.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 3",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Represa_do_Parque._-_panoramio_(10).jpg",
+   "titulo": "Represa do Parque. - panoramio (10)"
+  }
+ ],
+ "ponte-alta": [
+  {
+   "arquivo": "fotos/ponte-alta/1.jpg",
+   "autor": "WoL4p7oR",
+   "data": "2026-02-15",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=897651346338745",
+   "titulo": "Rua do bairro"
+  },
+  {
+   "arquivo": "fotos/ponte-alta/2.jpg",
+   "autor": "WoL4p7oR",
+   "data": "2026-02-15",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=1566812734546015",
+   "titulo": "Rua do bairro"
+  }
+ ],
+ "ponte-sao-joao": [
+  {
+   "arquivo": "fotos/ponte-sao-joao/1.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:A_obra_que_interligar%C3%A1_centro_e_o_bairro_da_Ponte_S%C3%A3o_Jo%C3%A3o_est%C3%A1_or%C3%A7ado_em_R$_5,1_milh%C3%B5es._-_panoramio.jpg",
+   "titulo": "A obra que interligará centro e o bairro da Ponte São João está orçado em R$ 5,1 milhões. - panoramio"
+  },
+  {
+   "arquivo": "fotos/ponte-sao-joao/2.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Constru%C3%A7%C3%A3o_da_nova_ponte_que_interligar%C3%A1_C%C3%AAntro-Ponte_S%C3%A3o_Jo%C3%A3o_Mar-2012._-_panoramio.jpg",
+   "titulo": "Construção da nova ponte que interligará Cêntro-Ponte São João Mar-2012. - panoramio"
+  },
+  {
+   "arquivo": "fotos/ponte-sao-joao/3.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Pr%C3%A9dio_da_Pozzani_que_dar%C3%A1_lugar_a_ponte_do_complexo_vi%C3%A1rio_que_ligar%C3%A1_centro_da_cidade_e_o_bairro_da_Ponte_S%C3%A3o_Jo%C3%A3o._-_panoramio.jpg",
+   "titulo": "Prédio da Pozzani que dará lugar a ponte do complexo viário que ligará centro da cidade e o bairro da Ponte São João. - panoramio"
+  },
+  {
+   "arquivo": "fotos/ponte-sao-joao/4.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Ainda_em_fase_de_licita%C3%A7%C3%A3o,_em_breve_aqui_ser%C3%A1_construido_o_t%C3%BAnel_sob_os_trilhos_da_ferrovia_que_ligar%C3%A1_a_Av._Uni%C3%A3o_dos_Ferrovi%C3%A1rios_ao_bairro_da_Ponte_S%C3%A3o_Jo%C3%A3o_com_objetivo_de_melhorar_o_fluxo_do_tr%C3%A2_-_panoramio.jpg",
+   "titulo": "Ainda em fase de licitação, em breve aqui será construido o túnel sob os trilhos da ferrovia que ligará a Av. União dos Ferroviários ao bairro da Ponte São João com objetivo de melhorar o fluxo do trâ - panoramio"
+  },
+  {
+   "arquivo": "fotos/ponte-sao-joao/5.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Com_o_t%C3%A9rmino_das_obras,_boa_parte_do_tr%C3%A1fego_ser%C3%A1_automaticamente_transferido_a_Rua_Dino,_desafogando_em_muito_a_Ponte_S%C3%A3o_Jo%C3%A3o._-_panoramio.jpg",
+   "titulo": "Com o término das obras, boa parte do tráfego será automaticamente transferido a Rua Dino, desafogando em muito a Ponte São João. - panoramio"
+  },
+  {
+   "arquivo": "fotos/ponte-sao-joao/6.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Rua_Dino,_trecho_que_receber%C3%A1_as_obras_do_complexo_vi%C3%A1rio_que_ligar%C3%A1_o_centro_ao_bairro_da_ponte_S%C3%A3o_Jo%C3%A3o._-_panoramio.jpg",
+   "titulo": "Rua Dino, trecho que receberá as obras do complexo viário que ligará o centro ao bairro da ponte São João. - panoramio"
+  }
+ ],
+ "poste": [
+  {
+   "arquivo": "fotos/poste/1.jpg",
+   "autor": "yaf1",
+   "data": "2021-10-25",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=333365448808319",
+   "titulo": "Rua do bairro"
+  },
+  {
+   "arquivo": "fotos/poste/2.jpg",
+   "autor": "marciosampaio",
+   "data": "2019-12-27",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=310161020617834",
+   "titulo": "Rua do bairro"
+  }
+ ],
+ "pracatu": [
+  {
+   "arquivo": "fotos/pracatu/1.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jundia%C3%AD,_SP,_Brazil_-_panoramio_(109).jpg",
+   "titulo": "Jundiaí, SP, Brazil - panoramio (109)"
+  },
+  {
+   "arquivo": "fotos/pracatu/2.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jundia%C3%AD,_SP,_Brazil_-_panoramio_(111).jpg",
+   "titulo": "Jundiaí, SP, Brazil - panoramio (111)"
+  },
+  {
+   "arquivo": "fotos/pracatu/3.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 7",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Rodovia_dos_Bandeirantes_-_SP_-_panoramio_(2).jpg",
+   "titulo": "Rodovia dos Bandeirantes - SP - panoramio (2)"
+  }
+ ],
+ "retiro": [
+  {
+   "arquivo": "fotos/retiro/1.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 3",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Estrada_alternativa_Retiro-Anhanguera._-_panoramio.jpg",
+   "titulo": "Estrada alternativa Retiro-Anhanguera. - panoramio"
+  },
+  {
+   "arquivo": "fotos/retiro/2.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 3",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Novos_apartamentos_em_fase_de_constru%C3%A7%C3%A3o,_localizado_na_Rua_do_Retiro._-_panoramio.jpg",
+   "titulo": "Novos apartamentos em fase de construção, localizado na Rua do Retiro. - panoramio"
+  },
+  {
+   "arquivo": "fotos/retiro/3.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 4",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Retiro,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio_(12).jpg",
+   "titulo": "Retiro, Jundiaí - SP, Brazil - panoramio (12)"
+  },
+  {
+   "arquivo": "fotos/retiro/4.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 4",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Retiro,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio_(13).jpg",
+   "titulo": "Retiro, Jundiaí - SP, Brazil - panoramio (13)"
+  },
+  {
+   "arquivo": "fotos/retiro/5.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Constru%C3%A7%C3%A3o_de_edif%C3%ADcios_Retiro._-_panoramio.jpg",
+   "titulo": "Construção de edifícios Retiro. - panoramio"
+  },
+  {
+   "arquivo": "fotos/retiro/6.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Practice_Clube_House_Rua_do_Retiro._-_panoramio.jpg",
+   "titulo": "Practice Clube House Rua do Retiro. - panoramio"
+  }
+ ],
+ "rio-acima": [
+  {
+   "arquivo": "fotos/rio-acima/1.jpg",
+   "autor": "marciosampaio",
+   "data": "2020-11-08",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=825663244712585",
+   "titulo": "Rua do bairro"
+  },
+  {
+   "arquivo": "fotos/rio-acima/2.jpg",
+   "autor": "marciosampaio",
+   "data": "2020-11-08",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=2942213056099288",
+   "titulo": "Rua do bairro"
+  },
+  {
+   "arquivo": "fotos/rio-acima/3.jpg",
+   "autor": "marciosampaio",
+   "data": "2020-01-07",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=1139382863153456",
+   "titulo": "Rua do bairro"
+  },
+  {
+   "arquivo": "fotos/rio-acima/4.jpg",
+   "autor": "marciosampaio",
+   "data": "2020-01-07",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=160958539300069",
+   "titulo": "Rua do bairro"
+  }
+ ],
+ "rio-das-pedras": [
+  {
+   "arquivo": "fotos/rio-das-pedras/1.jpg",
+   "autor": "WoL4p7oR",
+   "data": "2025-09-22",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=821589760309509",
+   "titulo": "Rua do bairro"
+  },
+  {
+   "arquivo": "fotos/rio-das-pedras/2.jpg",
+   "autor": "WoL4p7oR",
+   "data": "2025-09-22",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=784556990885034",
+   "titulo": "Rua do bairro"
+  }
+ ],
+ "roseira": [
+  {
+   "arquivo": "fotos/roseira/1.jpg",
+   "autor": "marciosampaio",
+   "data": "2019-12-31",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=208683197562093",
+   "titulo": "Rua do bairro"
+  },
+  {
+   "arquivo": "fotos/roseira/2.jpg",
+   "autor": "marciosampaio",
+   "data": "2019-12-31",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=3806348839490804",
+   "titulo": "Rua do bairro"
+  },
+  {
+   "arquivo": "fotos/roseira/3.jpg",
+   "autor": "marciosampaio",
+   "data": "2019-12-31",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=216993759954458",
+   "titulo": "Rua do bairro"
+  },
+  {
+   "arquivo": "fotos/roseira/4.jpg",
+   "autor": "marciosampaio",
+   "data": "2019-12-31",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=1182899822226756",
+   "titulo": "Rua do bairro"
+  }
+ ],
+ "samambaia": [
+  {
+   "arquivo": "fotos/samambaia/1.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 5",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jardim_Samambaia,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio_(1).jpg",
+   "titulo": "Jardim Samambaia, Jundiaí - SP, Brazil - panoramio (1)"
+  },
+  {
+   "arquivo": "fotos/samambaia/2.jpg",
+   "autor": "playfulbr",
+   "data": "2021-02-07",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=158827836207961",
+   "titulo": "Rua do bairro"
+  },
+  {
+   "arquivo": "fotos/samambaia/3.jpg",
+   "autor": "playfulbr",
+   "data": "2021-02-07",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=492930542034146",
+   "titulo": "Rua do bairro"
+  },
+  {
+   "arquivo": "fotos/samambaia/4.jpg",
+   "autor": "playfulbr",
+   "data": "2021-02-07",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=783010969241521",
+   "titulo": "Rua do bairro"
+  }
+ ],
+ "santa-gertrudes": [
+  {
+   "arquivo": "fotos/santa-gertrudes/1.jpg",
+   "autor": "WoL4p7oR",
+   "data": "2026-11-15",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=1831212801363195",
+   "titulo": "Rua do bairro"
+  }
+ ],
+ "sao-camilo": [
+  {
+   "arquivo": "fotos/sao-camilo/1.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:C%C3%B3rrego_da_Col%C3%B4nia._-_panoramio.jpg",
+   "titulo": "Córrego da Colônia. - panoramio"
+  },
+  {
+   "arquivo": "fotos/sao-camilo/2.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 6",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jundia%C3%AD_-_panoramio_(3).jpg",
+   "titulo": "Jundiaí - panoramio (3)"
+  },
+  {
+   "arquivo": "fotos/sao-camilo/3.jpg",
+   "autor": "marciosampaio",
+   "data": "2020-01-07",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=593882058670927",
+   "titulo": "Rua do bairro"
+  },
+  {
+   "arquivo": "fotos/sao-camilo/4.jpg",
+   "autor": "marciosampaio",
+   "data": "2020-01-07",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=324627962390207",
+   "titulo": "Rua do bairro"
+  }
+ ],
+ "sao-jose-da-pedra-santa": [
+  {
+   "arquivo": "fotos/sao-jose-da-pedra-santa/1.jpg",
+   "autor": "Sussunog",
+   "data": "2021-10-02",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=1730570793999831",
+   "titulo": "Rua do bairro"
+  },
+  {
+   "arquivo": "fotos/sao-jose-da-pedra-santa/2.jpg",
+   "autor": "marciosampaio",
+   "data": "2020-01-07",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=481796989743054",
+   "titulo": "Rua do bairro"
+  }
+ ],
+ "serra-do-japi": [
+  {
+   "arquivo": "fotos/serra-do-japi/1.jpg",
+   "autor": "Nortondefeis",
+   "data": "2013-06-16",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Borboleta_na_Serra_do_Japi_2.jpg",
+   "titulo": "Borboleta na Serra do Japi 2"
+  },
+  {
+   "arquivo": "fotos/serra-do-japi/2.jpg",
+   "autor": "Nortondefeis",
+   "data": "2013-05-18",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Mosca_na_Serra_do_Japi.jpg",
+   "titulo": "Mosca na Serra do Japi"
+  },
+  {
+   "arquivo": "fotos/serra-do-japi/3.jpg",
+   "autor": "AARS1975",
+   "data": "2017-01-11",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:REBIO_Municipal_da_Serra_do_Japi_-_AARS1975(002).jpg",
+   "titulo": "REBIO Municipal da Serra do Japi - AARS1975(002)"
+  },
+  {
+   "arquivo": "fotos/serra-do-japi/4.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Borboleta_Mimoniades_versicolor_Serra_do_Japi._-_panoramio.jpg",
+   "titulo": "Borboleta Mimoniades versicolor Serra do Japi. - panoramio"
+  },
+  {
+   "arquivo": "fotos/serra-do-japi/5.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Vista_Serra_do_Japi._-_panoramio.jpg",
+   "titulo": "Vista Serra do Japi. - panoramio"
+  },
+  {
+   "arquivo": "fotos/serra-do-japi/6.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Vista_parcial_da_Serra_do_Japi_regi%C3%A3o_Fazenda_Ermida._-_panoramio.jpg",
+   "titulo": "Vista parcial da Serra do Japi região Fazenda Ermida. - panoramio"
+  }
+ ],
+ "tamoio": [
+  {
+   "arquivo": "fotos/tamoio/1.jpg",
+   "autor": "Fernando Cesar Nox from Jundiaí, Brasil",
+   "data": "2016-10-16",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY 2.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:UNO_(29736556764).jpg",
+   "titulo": "UNO (29736556764)"
+  },
+  {
+   "arquivo": "fotos/tamoio/2.jpg",
+   "autor": "WoL4p7oR",
+   "data": "2026-09-04",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=1780560986600197",
+   "titulo": "Rua do bairro"
+  }
+ ],
+ "taruma": [
+  {
+   "arquivo": "fotos/taruma/1.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 7",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Portal_da_Colina._-_panoramio.jpg",
+   "titulo": "Portal da Colina. - panoramio"
+  },
+  {
+   "arquivo": "fotos/taruma/2.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jundia%C3%AD_Mirim,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio.jpg",
+   "titulo": "Jundiaí Mirim, Jundiaí - SP, Brazil - panoramio"
+  },
+  {
+   "arquivo": "fotos/taruma/3.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jundia%C3%AD_Mirim,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio_(1).jpg",
+   "titulo": "Jundiaí Mirim, Jundiaí - SP, Brazil - panoramio (1)"
+  },
+  {
+   "arquivo": "fotos/taruma/4.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Eucaliptos_Alguns_defendem_que_a_planta%C3%A7%C3%A3o_de_eucaliptos_permite_evitar_o_corte_e_abate_de_esp%C3%A9cies_nativas,_para_tais_fins,_pelo_que_seriam_uma_op%C3%A7%C3%A3o_adequada_a_terras_degradadas,_promovendo-se_a_economia_-_panoramio.jpg",
+   "titulo": "Eucaliptos Alguns defendem que a plantação de eucaliptos permite evitar o corte e abate de espécies nativas, para tais fins, pelo que seriam uma opção adequada a terras degradadas, promovendo-se a economia - panoramio"
+  },
+  {
+   "arquivo": "fotos/taruma/5.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Eucaliptos_Foi_implantado_no_Brasil_em_1909_pelo_engenheiro_agr%C3%B4nomo_Edmundo_Navarro_de_Andrade,_ent%C3%A3o_funcion%C3%A1rio_da_Cia._Paulista._No_Brasil_existem_extensas_%C3%A1reas_plantadas,_sobretudo,_no_Estado_de_Minas_-_panoramio.jpg",
+   "titulo": "Eucaliptos Foi implantado no Brasil em 1909 pelo engenheiro agrônomo Edmundo Navarro de Andrade, então funcionário da Cia. Paulista. No Brasil existem extensas áreas plantadas, sobretudo, no Estado de Minas - panoramio"
+  },
+  {
+   "arquivo": "fotos/taruma/6.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Rod._Const%C3%A2ncio_Cintra._-_panoramio.jpg",
+   "titulo": "Rod. Constâncio Cintra. - panoramio"
+  }
+ ],
+ "terra-nova": [
+  {
+   "arquivo": "fotos/terra-nova/1.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 7",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Rodovia_dos_Bandeirantes_-_SP_-_panoramio.jpg",
+   "titulo": "Rodovia dos Bandeirantes - SP - panoramio"
+  },
+  {
+   "arquivo": "fotos/terra-nova/2.jpg",
+   "autor": "bct",
+   "data": "2026-08-18",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=1586657186429302",
+   "titulo": "Rua do bairro"
+  },
+  {
+   "arquivo": "fotos/terra-nova/3.jpg",
+   "autor": "aledts",
+   "data": "2021-03-21",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=358205505639239",
+   "titulo": "Rua do bairro"
+  },
+  {
+   "arquivo": "fotos/terra-nova/4.jpg",
+   "autor": "aledts",
+   "data": "2021-03-21",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=998159960922140",
+   "titulo": "Rua do bairro"
+  }
+ ],
+ "tijuco-preto": [
+  {
+   "arquivo": "fotos/tijuco-preto/1.jpg",
+   "autor": "HOUER",
+   "data": "2025-07-30",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=691879533867051",
+   "titulo": "Rua do bairro"
+  }
+ ],
+ "toca": [
+  {
+   "arquivo": "fotos/toca/1.jpg",
+   "autor": "marciosampaio",
+   "data": "2019-12-31",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=467866930949925",
+   "titulo": "Rua do bairro"
+  },
+  {
+   "arquivo": "fotos/toca/2.jpg",
+   "autor": "marciosampaio",
+   "data": "2019-12-31",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=815007395802684",
+   "titulo": "Rua do bairro"
+  },
+  {
+   "arquivo": "fotos/toca/3.jpg",
+   "autor": "marciosampaio",
+   "data": "2019-12-31",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=1174733329647303",
+   "titulo": "Rua do bairro"
+  },
+  {
+   "arquivo": "fotos/toca/4.jpg",
+   "autor": "marciosampaio",
+   "data": "2019-12-31",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=156945939724213",
+   "titulo": "Rua do bairro"
+  }
+ ],
+ "torres-de-sao-jose": [
+  {
+   "arquivo": "fotos/torres-de-sao-jose/1.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Torres_de_S%C3%A3o_Jos%C3%A9_Maio_2010._-_panoramio.jpg",
+   "titulo": "Torres de São José Maio 2010. - panoramio"
+  },
+  {
+   "arquivo": "fotos/torres-de-sao-jose/2.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Greendac_Mai_2010._-_panoramio.jpg",
+   "titulo": "Greendac Mai 2010. - panoramio"
+  },
+  {
+   "arquivo": "fotos/torres-de-sao-jose/3.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Parque_da_Represa_Maio_2010._-_panoramio.jpg",
+   "titulo": "Parque da Represa Maio 2010. - panoramio"
+  },
+  {
+   "arquivo": "fotos/torres-de-sao-jose/4.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Rod._Geraldo_Dias_sentido_c%C3%AAntro_Mai_2010._-_panoramio.jpg",
+   "titulo": "Rod. Geraldo Dias sentido cêntro Mai 2010. - panoramio"
+  },
+  {
+   "arquivo": "fotos/torres-de-sao-jose/5.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 3",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Engordadouro,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio.jpg",
+   "titulo": "Engordadouro, Jundiaí - SP, Brazil - panoramio"
+  },
+  {
+   "arquivo": "fotos/torres-de-sao-jose/6.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Cidade_de_Jundia%C3%AD_visto_do_Bairro_Torres_S%C3%A3o_Jos%C3%A9_Mar_2010._-_panoramio.jpg",
+   "titulo": "Cidade de Jundiaí visto do Bairro Torres São José Mar 2010. - panoramio"
+  }
+ ],
+ "traviu": [
+  {
+   "arquivo": "fotos/traviu/1.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Itupeva_-_SP_-_panoramio_(2910).jpg",
+   "titulo": "Itupeva - SP - panoramio (2910)"
+  },
+  {
+   "arquivo": "fotos/traviu/2.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Itupeva_-_SP_-_panoramio_(2912).jpg",
+   "titulo": "Itupeva - SP - panoramio (2912)"
+  },
+  {
+   "arquivo": "fotos/traviu/3.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jundia%C3%AD_-_SP_-_panoramio_(908).jpg",
+   "titulo": "Jundiaí - SP - panoramio (908)"
+  },
+  {
+   "arquivo": "fotos/traviu/4.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jundia%C3%AD_-_SP_-_panoramio_(912).jpg",
+   "titulo": "Jundiaí - SP - panoramio (912)"
+  },
+  {
+   "arquivo": "fotos/traviu/5.jpg",
+   "autor": "Marcelo RosaMelo",
+   "data": "2019-04-03",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Floral_buds_of_cherimoya_(Annona_cherimola_Mill.).jpg",
+   "titulo": "Floral buds of cherimoya (Annona cherimola Mill.)"
+  },
+  {
+   "arquivo": "fotos/traviu/6.jpg",
+   "autor": "Marcelo RosaMelo",
+   "data": "2019-04-04",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Flower_of_cherimoya_(Annona_cherimola_Mill.)_in_female_state_being_visited_by_nitidulidae_beetle.jpg",
+   "titulo": "Flower of cherimoya (Annona cherimola Mill.) in female state being visited by nitidulidae beetle"
+  }
+ ],
+ "tulipas": [
+  {
+   "arquivo": "fotos/tulipas/1.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Administra%C3%A7%C3%A3o_do_Parque_Tulipas._-_panoramio.jpg",
+   "titulo": "Administração do Parque Tulipas. - panoramio"
+  },
+  {
+   "arquivo": "fotos/tulipas/2.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Com_extensa_%C3%A1rea_verde,_o_Parque_Bot%C3%A2nico_Tulipas_%C3%A9_uma_otima_op%C3%A7%C3%A3o_de_lazer_ao_moradores_de_Jundia%C3%AD_e_regi%C3%A3o._-_panoramio.jpg",
+   "titulo": "Com extensa área verde, o Parque Botânico Tulipas é uma otima opção de lazer ao moradores de Jundiaí e região. - panoramio"
+  },
+  {
+   "arquivo": "fotos/tulipas/3.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Parque_Bot%C3%A2nico_Tulipas._-_panoramio_(1).jpg",
+   "titulo": "Parque Botânico Tulipas. - panoramio (1)"
+  },
+  {
+   "arquivo": "fotos/tulipas/4.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Parque_Bot%C3%A2nico_Tulipas._-_panoramio_(2).jpg",
+   "titulo": "Parque Botânico Tulipas. - panoramio (2)"
+  },
+  {
+   "arquivo": "fotos/tulipas/5.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Parque_Bot%C3%A3nico_Tulipas._-_panoramio.jpg",
+   "titulo": "Parque Botãnico Tulipas. - panoramio"
+  },
+  {
+   "arquivo": "fotos/tulipas/6.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Desde_mar%C3%A7o_desse_ano_(2012),_quem_mora_em_Jundia%C3%AD,_j%C3%A1_pode_navegar_pela_internet_sem_gastar_um_centavo._Basta_estar_num_dos_parques_ou_terminais_de_%C3%B4nibus_do_munic%C3%ADpio_e,_%C3%A9_claro,_ter_um_nas_m%C3%A3os_um_sma_-_panoramio.jpg",
+   "titulo": "Desde março desse ano (2012), quem mora em Jundiaí, já pode navegar pela internet sem gastar um centavo. Basta estar num dos parques ou terminais de ônibus do município e, é claro, ter um nas mãos um sma - panoramio"
+  }
+ ],
+ "vale-azul": [
+  {
+   "arquivo": "fotos/vale-azul/1.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Vale_Azul,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio_(15).jpg",
+   "titulo": "Vale Azul, Jundiaí - SP, Brazil - panoramio (15)"
+  },
+  {
+   "arquivo": "fotos/vale-azul/2.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 7",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Lago_do_Loteamento_Vale_Azul._-_panoramio.jpg",
+   "titulo": "Lago do Loteamento Vale Azul. - panoramio"
+  },
+  {
+   "arquivo": "fotos/vale-azul/3.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 7",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Vale_Azul._-_panoramio_(1).jpg",
+   "titulo": "Vale Azul. - panoramio (1)"
+  },
+  {
+   "arquivo": "fotos/vale-azul/4.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Fl%C3%B4wers_Vale_Azul._-_panoramio.jpg",
+   "titulo": "Flôwers Vale Azul. - panoramio"
+  },
+  {
+   "arquivo": "fotos/vale-azul/5.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Vale_Azul,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio.jpg",
+   "titulo": "Vale Azul, Jundiaí - SP, Brazil - panoramio"
+  },
+  {
+   "arquivo": "fotos/vale-azul/6.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Lago_Vale_Azul._-_panoramio_(1).jpg",
+   "titulo": "Lago Vale Azul. - panoramio (1)"
+  }
+ ],
+ "vianelo": [
+  {
+   "arquivo": "fotos/vianelo/1.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 8",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Vista_parcial_Vianelo_Bonfiglioli._-_panoramio.jpg",
+   "titulo": "Vista parcial Vianelo Bonfiglioli. - panoramio"
+  },
+  {
+   "arquivo": "fotos/vianelo/2.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Vianelo-Bonfiglioli,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio_(23).jpg",
+   "titulo": "Vianelo-Bonfiglioli, Jundiaí - SP, Brazil - panoramio (23)"
+  },
+  {
+   "arquivo": "fotos/vianelo/3.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Vianelo-Bonfiglioli,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio_(24).jpg",
+   "titulo": "Vianelo-Bonfiglioli, Jundiaí - SP, Brazil - panoramio (24)"
+  },
+  {
+   "arquivo": "fotos/vianelo/4.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 4",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Av._Jo%C3%A3o_Benatti,_regi%C3%A3o_do_Vianelo._-_panoramio.jpg",
+   "titulo": "Av. João Benatti, região do Vianelo. - panoramio"
+  },
+  {
+   "arquivo": "fotos/vianelo/5.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 8",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Av._Paula_Penteado,_regi%C3%A3o_do_Vianelo._-_panoramio.jpg",
+   "titulo": "Av. Paula Penteado, região do Vianelo. - panoramio"
+  },
+  {
+   "arquivo": "fotos/vianelo/6.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Ponte_Torta_Regi%C3%A3o_da_Vianelo_sendo_revitalizado._-_panoramio.jpg",
+   "titulo": "Ponte Torta Região da Vianelo sendo revitalizado. - panoramio"
+  }
+ ],
+ "vila-arens": [
+  {
+   "arquivo": "fotos/vila-arens/1.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Av._Uni%C3%A3o_dos_Ferrovi%C3%A1rios,_regi%C3%A3o_da_Vila_Arens._-_panoramio.jpg",
+   "titulo": "Av. União dos Ferroviários, região da Vila Arens. - panoramio"
+  },
+  {
+   "arquivo": "fotos/vila-arens/2.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Vila_Arens-Vila_Progresso,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio_(14).jpg",
+   "titulo": "Vila Arens-Vila Progresso, Jundiaí - SP, Brazil - panoramio (14)"
+  },
+  {
+   "arquivo": "fotos/vila-arens/3.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Vila_Arens-Vila_Progresso,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio_(17).jpg",
+   "titulo": "Vila Arens-Vila Progresso, Jundiaí - SP, Brazil - panoramio (17)"
+  },
+  {
+   "arquivo": "fotos/vila-arens/4.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Igreja_da_Vila_Arens_(Nossa_Senhora_da_Concei%C3%A7%C3%A3o)._-_panoramio.jpg",
+   "titulo": "Igreja da Vila Arens (Nossa Senhora da Conceição). - panoramio"
+  },
+  {
+   "arquivo": "fotos/vila-arens/5.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Vila_Arens._-_panoramio.jpg",
+   "titulo": "Vila Arens. - panoramio"
+  },
+  {
+   "arquivo": "fotos/vila-arens/6.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Vila_Arens._-_panoramio_(1).jpg",
+   "titulo": "Vila Arens. - panoramio (1)"
+  }
+ ],
+ "vila-militar": [
+  {
+   "arquivo": "fotos/vila-militar/1.jpg",
+   "autor": "WoL4p7oR",
+   "data": "2025-07-15",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=1923071021866296",
+   "titulo": "Rua do bairro"
+  },
+  {
+   "arquivo": "fotos/vila-militar/2.jpg",
+   "autor": "WoL4p7oR",
+   "data": "2025-07-15",
+   "fonte": "Mapillary",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://www.mapillary.com/app/?pKey=1297920922047814",
+   "titulo": "Rua do bairro"
+  }
+ ],
+ "vila-municipal": [
+  {
+   "arquivo": "fotos/vila-municipal/1.jpg",
+   "autor": "Sturm",
+   "data": "2020-10-17",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Wiki_Takes_Jundiai_by_Sturm_(oct_2020)_372.jpg",
+   "titulo": "Wiki Takes Jundiai by Sturm (oct 2020) 372"
+  },
+  {
+   "arquivo": "fotos/vila-municipal/2.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 4",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Antiga_Universal._-_panoramio.jpg",
+   "titulo": "Antiga Universal. - panoramio"
+  },
+  {
+   "arquivo": "fotos/vila-municipal/3.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 8",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Obras_do_SESC_de_Jundia%C3%AD_Lazer,_Cultura_Esportes_e_muito_mais._Mar_2012._-_panoramio.jpg",
+   "titulo": "Obras do SESC de Jundiaí Lazer, Cultura Esportes e muito mais. Mar 2012. - panoramio"
+  },
+  {
+   "arquivo": "fotos/vila-municipal/4.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Vila_Hortolandia,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio_(16).jpg",
+   "titulo": "Vila Hortolandia, Jundiaí - SP, Brazil - panoramio (16)"
+  },
+  {
+   "arquivo": "fotos/vila-municipal/5.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Vila_Mun.,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio_(1).jpg",
+   "titulo": "Vila Mun., Jundiaí - SP, Brazil - panoramio (1)"
+  },
+  {
+   "arquivo": "fotos/vila-municipal/6.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Vila_Mun.,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio_(10).jpg",
+   "titulo": "Vila Mun., Jundiaí - SP, Brazil - panoramio (10)"
+  }
+ ],
+ "vila-progresso": [
+  {
+   "arquivo": "fotos/vila-progresso/1.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Av._Samuel_Martins._-_panoramio.jpg",
+   "titulo": "Av. Samuel Martins. - panoramio"
+  },
+  {
+   "arquivo": "fotos/vila-progresso/2.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Exemplar_de_Paineiras_Av._Samuel_Martins._-_panoramio.jpg",
+   "titulo": "Exemplar de Paineiras Av. Samuel Martins. - panoramio"
+  },
+  {
+   "arquivo": "fotos/vila-progresso/3.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 6",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Anhanguera_-_panoramio_(1).jpg",
+   "titulo": "Anhanguera - panoramio (1)"
+  },
+  {
+   "arquivo": "fotos/vila-progresso/4.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jundia%C3%AD_-_SP_-_panoramio_(900).jpg",
+   "titulo": "Jundiaí - SP - panoramio (900)"
+  },
+  {
+   "arquivo": "fotos/vila-progresso/5.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jundia%C3%AD_-_SP_-_panoramio_(901).jpg",
+   "titulo": "Jundiaí - SP - panoramio (901)"
+  },
+  {
+   "arquivo": "fotos/vila-progresso/6.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 6",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jundia%C3%AD_-_panoramio_(2).jpg",
+   "titulo": "Jundiaí - panoramio (2)"
+  }
+ ],
+ "vila-rami": [
+  {
+   "arquivo": "fotos/vila-rami/1.jpg",
+   "autor": "Ivan Machado",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Rua_Luiz_Salom%C3%A3o,_Vila_Rami,_Jundia%C3%AD_-_panoramio.jpg",
+   "titulo": "Rua Luiz Salomão, Vila Rami, Jundiaí - panoramio"
+  },
+  {
+   "arquivo": "fotos/vila-rami/2.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 9",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Vianelo-Bonfiglioli,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio_(25).jpg",
+   "titulo": "Vianelo-Bonfiglioli, Jundiaí - SP, Brazil - panoramio (25)"
+  },
+  {
+   "arquivo": "fotos/vila-rami/3.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 9",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Vianelo-Bonfiglioli,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio_(27).jpg",
+   "titulo": "Vianelo-Bonfiglioli, Jundiaí - SP, Brazil - panoramio (27)"
+  },
+  {
+   "arquivo": "fotos/vila-rami/4.jpg",
+   "autor": "Ivan Machado",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Via_Anhnag%C3%BCera_-_Residencial_Anchieta_-_panoramio.jpg",
+   "titulo": "Via Anhnagüera - Residencial Anchieta - panoramio"
+  },
+  {
+   "arquivo": "fotos/vila-rami/5.jpg",
+   "autor": "Ivan Machado",
+   "data": "Taken on 4",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Monumento_Jundi%C3%A1_na_Avenida_14_de_Dezembro_-_panoramio.jpg",
+   "titulo": "Monumento Jundiá na Avenida 14 de Dezembro - panoramio"
+  },
+  {
+   "arquivo": "fotos/vila-rami/6.jpg",
+   "autor": "FernandoSantos",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Jundia%C3%AD_-_SP_-_panoramio_(904).jpg",
+   "titulo": "Jundiaí - SP - panoramio (904)"
+  }
+ ],
+ "vila-rio-branco": [
+  {
+   "arquivo": "fotos/vila-rio-branco/1.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Rio_Jundia%C3%AD_,_regi%C3%A3o_da_Vila_Rio_Branco._-_panoramio.jpg",
+   "titulo": "Rio Jundiaí , região da Vila Rio Branco. - panoramio"
+  },
+  {
+   "arquivo": "fotos/vila-rio-branco/2.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Vila_Rio_Branco,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio_(34).jpg",
+   "titulo": "Vila Rio Branco, Jundiaí - SP, Brazil - panoramio (34)"
+  },
+  {
+   "arquivo": "fotos/vila-rio-branco/3.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 1",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Vila_Rio_Branco,_Jundia%C3%AD_-_SP,_Brazil_-_panoramio_(35).jpg",
+   "titulo": "Vila Rio Branco, Jundiaí - SP, Brazil - panoramio (35)"
+  },
+  {
+   "arquivo": "fotos/vila-rio-branco/4.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 3",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Casa_e_Constru%C3%A7%C3%A3o_(_C%5EC),_regi%C3%A3o_da_Vila_Rio_Branco._-_panoramio.jpg",
+   "titulo": "Casa e Construção ( C^C), região da Vila Rio Branco. - panoramio"
+  },
+  {
+   "arquivo": "fotos/vila-rio-branco/5.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 8",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Amanhecer._-_panoramio.jpg",
+   "titulo": "Amanhecer. - panoramio"
+  },
+  {
+   "arquivo": "fotos/vila-rio-branco/6.jpg",
+   "autor": "joao batista Shimoto",
+   "data": "Taken on 2",
+   "fonte": "Wikimedia Commons",
+   "licenca": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Fl%C3%B4wers._-_panoramio_(4).jpg",
+   "titulo": "Flôwers. - panoramio (4)"
+  }
+ ]
+}

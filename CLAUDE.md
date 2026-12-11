@@ -15,7 +15,8 @@ Mapa interativo dos bairros de Jundiaí, só para uso do Jaff (celular Android e
 - **Google Maps JS + Places API (New) ao vivo, do navegador.** A chave fica no `app.js` (site
   público, decisão do Jaff em 11/12/2026; antes ficava no `localStorage`). Protegem: restrição de site e de APIs
   e as cotas diárias no Google Cloud. Os termos do Google proíbem guardar conteúdo do Places (fotos, notas, avaliações): cache só em
-  memória, na sessão. Crédito do autor em cada foto.
+  memória, na sessão. Fotos dos bairros são fixas, no repo (`scripts/baixar_fotos.py`: Wikimedia Commons +
+  Mapillary), com crédito do autor; o Google só dá a lista de lugares.
 - **Limites oficiais:** IBGE, Malha de Bairros 2022 (LC 461/2008) = 73 bairros. O resto do município (Serra do
   Japi) é a 74ª área, `tipo: reserva`. Nomes populares (loteamentos, "Jardim X") não viram polígonos: a busca
   acha o lugar no Google e diz em que bairro oficial ele cai.
@@ -29,6 +30,7 @@ Mapa interativo dos bairros de Jundiaí, só para uso do Jaff (celular Android e
 |---|---|
 | `scripts/preparar_bairros.py` | Gera `data/bairros.geojson` (baixa do espelho geobr no GitHub, recorta, `coverage_simplify`, vizinhos, cores). |
 | `data/bairros.geojson` | 74 áreas: `id` (slug), `nome`, `tipo` (bairro/reserva), `codigo_ibge`, `area_km2`, `rotulo` [lng,lat], `vizinhos`, `cor` (0–5). |
+| `scripts/baixar_fotos.py`, `fotos/`, `data/fotos.json` | Fotos fixas por bairro e créditos. Token do Mapillary em `~/.config/bairros-jundiai/mapillary_token`, nunca no repo. |
 | `index.html`, `estilo.css`, `app.js` | A página. Rotas por hash: `#<id do bairro>`. Se o Google falhar: MapLibre ou SVG. |
 
 ## Pendências

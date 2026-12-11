@@ -25,8 +25,7 @@ const CATEGORIAS = [
   {id: 'lojas', nome: 'Lojas', tipos: ['supermarket', 'clothing_store', 'department_store', 'home_goods_store', 'pet_store', 'hardware_store', 'electronics_store', 'book_store', 'furniture_store']},
   {id: 'servicos', nome: 'Serviços', tipos: ['pharmacy', 'hospital', 'gym', 'bank', 'school', 'veterinary_care', 'post_office']},
 ];
-const CAMPOS = ['id', 'displayName', 'location', 'primaryTypeDisplayName', 'photos', 'googleMapsURI', 'formattedAddress'];
-const N_FOTOS = 8;
+const CAMPOS = ['id', 'displayName', 'location', 'primaryTypeDisplayName', 'googleMapsURI', 'formattedAddress'];
 
 let bairros = [], porId = {}, bboxTotal = null;
 let sel = null, aba = 'pontos';
@@ -131,13 +130,12 @@ function mostrarFicha(id) {
       <a href="https://jundiai.sp.gov.br/conhecaseubairro/" target="_blank" rel="noopener">Conheça seu Bairro (Prefeitura)</a>
     </div>`;
   destacar(); enquadrar(id); topoPainel();
+  mostrarFotos(id);
   if (!G) {
-    $('#fotos').outerHTML = `<div class="fotosVazio">${googleFalhou ? 'Fotos e lugares indisponíveis agora' : 'Carregando o Google…'}</div>`;
     $('#lugares').innerHTML = googleFalhou ? `<li class="estado">O Google Maps não respondeu. Tente recarregar mais tarde.</li>` : '';
     return;
   }
   carregarAba(id);
-  carregarFotos(id);
 }
 
 async function buscarCategoria(id, catId) {
@@ -190,21 +188,18 @@ async function carregarAba(id) {
   }
 }
 
-async function carregarFotos(id) {
+// Fotos fixas, guardadas no site (scripts/baixar_fotos.py): Wikimedia Commons e Mapillary, com crédito.
+let fotosFixas = null;
+const fotosProntas = fetch('data/fotos.json').then(r => r.json()).then(d => { fotosFixas = d; }).catch(() => { fotosFixas = {}; });
+async function mostrarFotos(id) {
+  if (!fotosFixas) await fotosProntas;
   const caixaFotos = $('#fotos');
-  caixaFotos.innerHTML = `<div class="fotosVazio" style="width:100%">Carregando fotos…</div>`;
-  const res = await Promise.allSettled([buscarCategoria(id, 'pontos'), buscarCategoria(id, 'comer')]);
-  if (sel !== id || !$('#fotos')) return;
-  const vistos = new Set(), fotos = [];
-  for (const r of res) if (r.status === 'fulfilled') for (const pl of r.value) {
-    if (fotos.length >= N_FOTOS || vistos.has(pl.id) || !pl.photos?.length) continue;
-    vistos.add(pl.id); fotos.push([pl, pl.photos[0]]);
-  }
-  if (!fotos.length) { caixaFotos.outerHTML = `<div class="fotosVazio">Sem fotos dos lugares deste bairro</div>`; return; }
-  caixaFotos.innerHTML = fotos.map(([pl, ft]) => {
-    const a = ft.authorAttributions?.[0];
-    const autor = a ? (a.uri ? `<a href="${esc(a.uri)}" target="_blank" rel="noopener">${esc(a.displayName)}</a>` : esc(a.displayName)) : '';
-    return `<figure><img loading="lazy" src="${esc(ft.getURI({maxWidth: 800, maxHeight: 600}))}" alt="${esc(pl.displayName)}"><figcaption>${esc(pl.displayName)}${autor ? ' · foto: ' + autor : ''}</figcaption></figure>`;
+  if (sel !== id || !caixaFotos) return;
+  const fotos = fotosFixas[id] || [];
+  if (!fotos.length) { caixaFotos.outerHTML = `<div class="fotosVazio">Ainda sem fotos deste bairro</div>`; return; }
+  caixaFotos.innerHTML = fotos.map(f => {
+    const credito = `${esc(f.autor)}${f.licenca ? ', ' + esc(f.licenca) : ''} · ${esc(f.fonte)}`;
+    return `<figure><img loading="lazy" src="${esc(f.arquivo)}" alt="${esc(f.titulo)}"><figcaption>${esc(f.titulo)} · foto: <a href="${esc(f.pagina)}" target="_blank" rel="noopener">${credito}</a></figcaption></figure>`;
   }).join('');
 }
 

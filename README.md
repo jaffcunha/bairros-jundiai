@@ -51,6 +51,18 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 O script baixa os arquivos (~300 MB, guardados em `data/tmp/`), recorta Jundiaí, simplifica as bordas sem abrir
 frestas entre vizinhos e calcula área, vizinhos, ponto do rótulo e uma cor por bairro (vizinhos nunca repetem cor).
 
+## Fotos
+
+As fotos de cada bairro ficam no próprio site (`fotos/<id>/`, créditos em `data/fotos.json`): até 6 do
+[Wikimedia Commons](https://commons.wikimedia.org) com coordenada dentro do bairro e, onde há menos de 3, fotos de
+rua do [Mapillary](https://www.mapillary.com) (CC BY-SA). As fotos do Google não podem ser guardadas e saíram do site.
+
+```sh
+MAPILLARY_TOKEN='MLY|…' python3 scripts/baixar_fotos.py   # só baixa bairros que ainda não têm fotos
+```
+
+O token do Mapillary fica fora do repo (no Mac do Jaff: `~/.config/bairros-jundiai/mapillary_token`).
+
 ## Rodar localmente
 
 ```sh
