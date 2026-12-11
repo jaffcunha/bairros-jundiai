@@ -19,7 +19,7 @@ Mapa interativo dos bairros de Jundiaí, só para uso do Jaff (celular Android e
   Japi) é a 74ª área, `tipo: reserva`. Nomes populares (loteamentos, "Jardim X") não viram polígonos: a busca
   acha o lugar no Google e diz em que bairro oficial ele cai.
 - **Custo perto de zero:** busca só ao abrir bairro/aba, fotos com `loading=lazy`, limite diário na própria
-  página (`bj:limite`, padrão 30) além das cotas no Google Cloud.
+  página (`bj:limite`, padrão 150) além das cotas no Google Cloud.
 - Hospedagem gratuita.
 
 ## Estrutura

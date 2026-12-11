@@ -12,7 +12,7 @@ const ls = {
 const PALETA = ['#d1495b', '#e9a23b', '#00798c', '#30638e', '#a2557a', '#5c6b73'];
 const COR_SERRA = '#2f7a43';
 const VINHO = '#5b1a36';
-const LIMITE_PADRAO = 30;
+const LIMITE_PADRAO = 150; // sem nota/avaliações a busca é Nearby Search Pro: 5.000 grátis/mês
 const CENTRO = {lat: -23.19, lng: -46.89};
 
 // Tipos do Places API (New), tabela A. A busca ordena por popularidade.
@@ -22,7 +22,7 @@ const CATEGORIAS = [
   {id: 'lojas', nome: 'Lojas', tipos: ['supermarket', 'clothing_store', 'department_store', 'home_goods_store', 'pet_store', 'hardware_store', 'electronics_store', 'book_store', 'furniture_store']},
   {id: 'servicos', nome: 'Serviços', tipos: ['pharmacy', 'hospital', 'gym', 'bank', 'school', 'veterinary_care', 'post_office']},
 ];
-const CAMPOS = ['id', 'displayName', 'location', 'rating', 'userRatingCount', 'primaryTypeDisplayName', 'photos', 'googleMapsURI', 'formattedAddress'];
+const CAMPOS = ['id', 'displayName', 'location', 'primaryTypeDisplayName', 'photos', 'googleMapsURI', 'formattedAddress'];
 const N_FOTOS = 8;
 
 let bairros = [], porId = {}, bboxTotal = null;
@@ -60,6 +60,7 @@ const corDe = p => p.tipo === 'reserva' ? COR_SERRA : PALETA[p.cor % PALETA.leng
 /* ---------- uso diário (proteção de custo) ---------- */
 function hoje() { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; }
 function uso() { try { const u = JSON.parse(ls.get('bj:uso') || '{}'); return u.dia === hoje() ? u : {dia: hoje(), n: 0}; } catch { return {dia: hoje(), n: 0}; } }
+if (ls.get('bj:limite') === '30') ls.del('bj:limite'); // 30 era o padrão antigo
 const limite = () => Number(ls.get('bj:limite')) || LIMITE_PADRAO;
 function gastarBusca() {
   const u = uso();
@@ -179,9 +180,8 @@ async function carregarAba(id) {
     if (sel !== id || !$('#lugares')) return;
     if (!places.length) { lista.innerHTML = `<li class="estado">Nada encontrado nesta categoria dentro do bairro.</li>`; limparPontos(); return; }
     lista.innerHTML = places.map((pl, i) => {
-      const nota = pl.rating ? `${pl.rating.toLocaleString('pt-BR', {minimumFractionDigits: 1})} ★<small>${(pl.userRatingCount || 0).toLocaleString('pt-BR')} aval.</small>` : '';
       const sub = [pl.primaryTypeDisplayName, pl.formattedAddress?.split(' - ')[0]].filter(Boolean).join(' · ');
-      return `<li id="lugar-${i + 1}"><a href="${esc(pl.googleMapsURI || '#')}" target="_blank" rel="noopener"><span class="n">${i + 1}</span><span><span class="t">${esc(pl.displayName)}</span><span class="s">${esc(sub)}</span></span><span class="nota">${nota}</span></a></li>`;
+      return `<li id="lugar-${i + 1}"><a href="${esc(pl.googleMapsURI || '#')}" target="_blank" rel="noopener"><span class="n">${i + 1}</span><span><span class="t">${esc(pl.displayName)}</span><span class="s">${esc(sub)}</span></span></a></li>`;
     }).join('');
     mostrarPontos(places);
   } catch (e) {

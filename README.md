@@ -20,10 +20,10 @@ A chave fica só no aparelho (no `localStorage` do navegador), nunca no código.
      (ex.: `https://jaffcunha.github.io/bairros-jundiai/*`).
    - *Restrições de API:* só **Maps JavaScript API** e **Places API (New)**.
 5. **Proteção de custo** (recomendado):
-   - *APIs e serviços → Places API (New) → Cotas:* baixe os limites "por dia" das buscas (Nearby e Text Search)
-     para 30 (cabe na franquia grátis de ~1.000 por mês).
+   - *APIs e serviços → Places API (New) → Cotas:* baixe os limites "por dia" das buscas: Nearby para 150 e Text Search para 30. Sem nota
+     nem avaliações, a busca é cobrada como Pro (5.000 grátis por mês).
    - *Faturamento → Orçamentos e alertas:* um orçamento de R$ 10 com alerta por e-mail (o alerta avisa, não bloqueia).
-   - A página tem também um limite próprio de buscas por dia (padrão 30, no menu ☰).
+   - A página tem também um limite próprio de buscas por dia (padrão 150, no menu ☰).
 6. Abra a página, toque em ☰, cole a chave e salve.
 
 ### Quanto cada coisa gasta

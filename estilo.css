@@ -65,13 +65,11 @@ button{cursor:pointer}
 .abas button[aria-selected=true]{background:var(--vinho);border-color:var(--vinho);color:#fff}
 .lugares{list-style:none;margin:0;padding:0}
 .lugares li{border-bottom:1px solid var(--line)}
-.lugares a{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 2px;color:inherit;text-decoration:none;min-height:56px}
+.lugares a{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;align-items:center;padding:10px 2px;color:inherit;text-decoration:none;min-height:56px}
 .lugares a:hover{background:var(--soft)}
 .lugares .n{width:24px;height:24px;border-radius:12px;background:var(--vinho);color:#fff;font-size:13px;font-weight:600;display:grid;place-items:center}
 .lugares .t{font-weight:600;display:block}
 .lugares .s{color:var(--mute);font-size:14px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.lugares .nota{font-weight:600;font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
-.lugares .nota small{display:block;color:var(--mute);font-weight:400;font-size:12px}
 .estado{color:var(--mute);padding:14px 2px}
 .vizinhos{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 0}
 .vizinhos button{min-height:36px;padding:0 12px;border-radius:18px;border:1px solid var(--line);background:var(--bg);font-size:14px}
