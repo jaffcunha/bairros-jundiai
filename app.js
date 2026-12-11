@@ -12,7 +12,7 @@ const ls = {
 const PALETA = ['#d1495b', '#e9a23b', '#00798c', '#30638e', '#a2557a', '#5c6b73'];
 const COR_SERRA = '#2f7a43';
 const VINHO = '#5b1a36';
-const LIMITE_PADRAO = 150;
+const LIMITE_PADRAO = 30;
 const CENTRO = {lat: -23.19, lng: -46.89};
 
 // Tipos do Places API (New), tabela A. A busca ordena por popularidade.
