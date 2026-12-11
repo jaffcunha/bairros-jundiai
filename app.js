@@ -28,6 +28,7 @@ const N_FOTOS = 8;
 let bairros = [], porId = {}, bboxTotal = null;
 let sel = null, aba = 'pontos';
 let G = null;            // {Place, Rank} quando o Google carregou
+let googleFalhou = false;
 let gmap = null, pontos = null, rotulos = null;
 const cache = new Map(); // `${bairro}:${categoria}` -> Promise<Place[]> (só nesta sessão)
 
@@ -127,7 +128,7 @@ function mostrarFicha(id) {
     </div>`;
   destacar(); enquadrar(id); topoPainel();
   if (!G) {
-    const comChave = !!ls.get('bj:chave');
+    const comChave = !!ls.get('bj:chave') && !googleFalhou;
     $('#fotos').outerHTML = `<div class="fotosVazio">${comChave ? 'Carregando o Google…' : 'Fotos e lugares aparecem com a chave do Google'}</div>`;
     $('#lugares').innerHTML = comChave ? '' : `<li class="estado">Adicione a chave do Google no menu ☰ para ver pontos, restaurantes, lojas e serviços.</li>`;
     return;
@@ -219,7 +220,7 @@ function carregarScript(chave) {
 
 async function iniciarGoogle(chave) {
   window.gm_authFailure = () => {
-    G = null; gmap = null; pontos = null; rotulos = null;
+    G = null; gmap = null; pontos = null; rotulos = null; googleFalhou = true;
     desenharSvg(); rota();
     avisar('O Google recusou a chave. Confira a chave e as restrições dela no Google Cloud.', {rotulo: 'Configurar', fazer: abrirConfig});
   };
@@ -419,6 +420,6 @@ let geo = null;
     return;
   }
   try { await iniciarGoogle(chave); rota(); }
-  catch (e) { avisar((e.message || 'Erro no Google Maps.') + ' Usando só os contornos.', {rotulo: 'Configurar', fazer: abrirConfig}); }
+  catch (e) { googleFalhou = true; rota(); avisar((e.message || 'Erro no Google Maps.') + ' Usando só os contornos.', {rotulo: 'Configurar', fazer: abrirConfig}); }
 })();
 }
