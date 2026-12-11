@@ -101,14 +101,8 @@ button{cursor:pointer}
 /* Nome do bairro sob o mouse */
 #dica{position:fixed;z-index:40;transform:translate(-50%,calc(-100% - 12px));background:#1d1a1c;color:#fff;font:600 13px/1 Inter,sans-serif;padding:7px 10px;border-radius:6px;pointer-events:none;white-space:nowrap}
 #dica[hidden]{display:none}
-.leaflet-tooltip.dicaLivre{background:#1d1a1c;color:#fff;border:0;font:600 13px/1 Inter,sans-serif;padding:7px 10px;box-shadow:none}
-.leaflet-tooltip.dicaLivre::before{border-top-color:#1d1a1c}
-.rotuloBairro span{display:inline-block;transform:translate(-50%,-50%);font:600 11px/1.1 Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#6b4a58;text-shadow:0 0 2px #fff,0 0 3px #fff,0 0 4px #fff;white-space:nowrap;pointer-events:none}
-.rotuloBairro.sel{z-index:1000!important}
-.rotuloBairro.sel span{font-size:14px;font-weight:700;letter-spacing:.03em;color:var(--vinho)}
-.rotulos-off .rotuloBairro{display:none}
-.rotulos-off .rotuloBairro.sel{display:block}
-.leaflet-container{font:inherit;background:var(--soft)}
+.voce{width:18px;height:18px;border-radius:50%;background:#1a73e8;border:3px solid #fff;box-shadow:0 0 0 2px rgba(26,115,232,.35)}
+.maplibregl-map{font:inherit}
 
 /* Rótulos sobre o Google Maps */
 .rotulo{position:absolute;transform:translate(-50%,-50%);font:600 11px/1.1 Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#6b4a58;text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 3px #fff;white-space:nowrap;pointer-events:none}

@@ -30,7 +30,7 @@ let sel = null, aba = 'pontos';
 let G = null;            // {Place, Rank} quando o Google carregou
 let googleFalhou = false;
 let gmap = null, pontos = null, rotulos = null;
-let lmap = null, lcamada = null, lrotulos = [], lvoce = null; // mapa livre (Leaflet + OpenStreetMap)
+let lmap = null, lvoce = null, lselAnt = null; // mapa livre (MapLibre + OpenFreeMap)
 const cache = new Map(); // `${bairro}:${categoria}` -> Promise<Place[]> (só nesta sessão)
 
 /* ---------- geometria ---------- */
@@ -288,7 +288,8 @@ function limparPontos() { if (pontos) pontos.forEach(f => { if (!f.getProperty('
 function marcarVoce(lat, lng) {
   if (lmap) {
     if (lvoce) lvoce.remove();
-    lvoce = L.circleMarker([lat, lng], {radius: 8, color: '#fff', weight: 3, fillColor: '#1a73e8', fillOpacity: 1}).addTo(lmap);
+    const el = document.createElement('div'); el.className = 'voce';
+    lvoce = new maplibregl.Marker({element: el}).setLngLat([lng, lat]).addTo(lmap);
     return;
   }
   if (!pontos) return;
@@ -306,8 +307,9 @@ function mostrarDica(nome, ev) {
 }
 function esconderDica() { const d = $('#dica'); if (d) d.hidden = true; }
 
-/* ---------- mapa livre: Leaflet + OpenStreetMap (sem chave) ---------- */
-const LEAFLET = 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/';
+/* ---------- mapa livre: MapLibre + OpenFreeMap (sem chave) ---------- */
+const MAPLIBRE = 'https://unpkg.com/maplibre-gl@4.7.1/dist/';
+const ESTILO_LIVRE = 'https://tiles.openfreemap.org/styles/liberty';
 function carregarArquivo(tag, url) {
   return new Promise((ok, erro) => {
     const el = document.createElement(tag);
@@ -316,40 +318,45 @@ function carregarArquivo(tag, url) {
     document.head.append(el);
   });
 }
-const estiloLivre = f => {
-  const s = f.properties.id === sel, serra = f.properties.tipo === 'reserva';
-  return s ? {fillColor: VINHO, fillOpacity: 0.1, color: VINHO, weight: 3.5, opacity: 1, dashArray: null}
-    : {fillColor: serra ? COR_SERRA : VINHO, fillOpacity: serra ? 0.08 : 0.01, color: VINHO, weight: 1.6, opacity: 0.7, dashArray: '6 5'};
-};
-function atualizarRotulosLivres() {
-  if (!lmap) return;
-  lmap.getContainer().classList.toggle('rotulos-off', lmap.getZoom() < 12.5);
-  for (const [id, m] of lrotulos) m.getElement()?.classList.toggle('sel', id === sel);
-}
-async function iniciarLivre() {
-  if (!window.L) await Promise.all([carregarArquivo('link', LEAFLET + 'leaflet.min.css'), carregarArquivo('script', LEAFLET + 'leaflet.min.js')]);
-  $('#mapa').innerHTML = '';
-  lmap = L.map($('#mapa'), {zoomSnap: 0.5});
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
-    subdomains: 'abcd', maxZoom: 19,
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>',
-  }).addTo(lmap);
-  lcamada = L.geoJSON(geo, {
-    style: estiloLivre,
-    onEachFeature: (f, camada) => {
-      camada.bindTooltip(f.properties.nome, {sticky: true, direction: 'top', offset: [0, -8], className: 'dicaLivre'});
-      camada.on('click', () => { limparAviso(); selecionar(f.properties.id); });
-      camada.on('mouseover', () => camada.setStyle({fillOpacity: 0.14}));
-      camada.on('mouseout', () => lcamada.resetStyle(camada));
-    },
-  }).addTo(lmap);
-  lrotulos = bairros.map(f => {
-    const [lng, lat] = f.properties.rotulo;
-    const m = L.marker([lat, lng], {interactive: false, keyboard: false, icon: L.divIcon({className: 'rotuloBairro', html: `<span>${esc(f.properties.nome)}</span>`, iconSize: null})}).addTo(lmap);
-    return [f.properties.id, m];
-  });
-  lmap.on('zoomend', atualizarRotulosLivres);
-  destacar(); enquadrar(sel); atualizarRotulosLivres();
+const idNum = {}; // feature-state do MapLibre usa ids numéricos
+function iniciarLivre() {
+  return (async () => {
+    if (!window.maplibregl) await Promise.all([carregarArquivo('link', MAPLIBRE + 'maplibre-gl.css'), carregarArquivo('script', MAPLIBRE + 'maplibre-gl.js')]);
+    $('#mapa').innerHTML = '';
+    const [x0, y0, x1, y1] = bboxTotal;
+    const m = new maplibregl.Map({container: $('#mapa'), style: ESTILO_LIVRE, bounds: [[x0, y0], [x1, y1]], fitBoundsOptions: {padding: 16}, attributionControl: {compact: true}, dragRotate: false, pitchWithRotate: false});
+    m.touchZoomRotate.disableRotation();
+    m.addControl(new maplibregl.NavigationControl({showCompass: false}), 'top-left');
+    await new Promise((ok, erro) => { m.once('load', ok); m.once('error', e => erro(new Error('Não consegui carregar o mapa de ruas.'))); });
+    bairros.forEach((f, i) => { idNum[f.properties.id] = i + 1; });
+    const areas = {type: 'FeatureCollection', features: bairros.map((f, i) => ({type: 'Feature', id: i + 1, properties: {id: f.properties.id, nome: f.properties.nome, serra: f.properties.tipo === 'reserva'}, geometry: f.geometry}))};
+    const rotulosGeo = {type: 'FeatureCollection', features: bairros.map(f => ({type: 'Feature', properties: {id: f.properties.id, nome: f.properties.nome}, geometry: {type: 'Point', coordinates: f.properties.rotulo}}))};
+    m.addSource('bairros', {type: 'geojson', data: areas});
+    m.addSource('rotulos', {type: 'geojson', data: rotulosGeo});
+    m.addLayer({id: 'b-fundo', type: 'fill', source: 'bairros', paint: {
+      'fill-color': ['case', ['get', 'serra'], COR_SERRA, VINHO],
+      'fill-opacity': ['case', ['boolean', ['feature-state', 'sel'], false], 0.1, ['boolean', ['feature-state', 'hover'], false], 0.12, ['get', 'serra'], 0.07, 0]}});
+    m.addLayer({id: 'b-borda', type: 'line', source: 'bairros', paint: {'line-color': VINHO, 'line-opacity': 0.7, 'line-width': 1.6, 'line-dasharray': [3, 2.5]}});
+    m.addLayer({id: 'b-sel', type: 'line', source: 'bairros', filter: ['==', ['get', 'id'], ''], paint: {'line-color': VINHO, 'line-width': 3.5}});
+    const fonte = ['Noto Sans Bold'];
+    m.addLayer({id: 'b-nomes', type: 'symbol', source: 'rotulos', minzoom: 11.5, filter: ['!=', ['get', 'id'], ''], layout: {
+      'text-field': ['upcase', ['get', 'nome']], 'text-font': fonte, 'text-size': 11, 'text-letter-spacing': 0.08, 'text-max-width': 8, 'text-padding': 4},
+      paint: {'text-color': '#6b4a58', 'text-halo-color': '#ffffff', 'text-halo-width': 1.6}});
+    m.addLayer({id: 'b-nome-sel', type: 'symbol', source: 'rotulos', filter: ['==', ['get', 'id'], ''], layout: {
+      'text-field': ['upcase', ['get', 'nome']], 'text-font': fonte, 'text-size': 15, 'text-letter-spacing': 0.04, 'text-allow-overlap': true, 'text-max-width': 10},
+      paint: {'text-color': VINHO, 'text-halo-color': '#ffffff', 'text-halo-width': 2}});
+    let hover = null;
+    m.on('mousemove', 'b-fundo', e => {
+      const f = e.features[0];
+      if (hover !== f.id) { if (hover) m.setFeatureState({source: 'bairros', id: hover}, {hover: false}); hover = f.id; m.setFeatureState({source: 'bairros', id: hover}, {hover: true}); }
+      m.getCanvas().style.cursor = 'pointer';
+      mostrarDica(f.properties.nome, e.originalEvent);
+    });
+    m.on('mouseleave', 'b-fundo', () => { if (hover) m.setFeatureState({source: 'bairros', id: hover}, {hover: false}); hover = null; m.getCanvas().style.cursor = ''; esconderDica(); });
+    m.on('click', 'b-fundo', e => { limparAviso(); selecionar(e.features[0].properties.id); });
+    lmap = m;
+    destacar(); enquadrar(sel);
+  })();
 }
 
 /* ---------- mapa: contornos sem chave ---------- */
@@ -369,9 +376,12 @@ function desenharSvg() {
 function destacar() {
   if (gmap) { gmap.data.setStyle(gmap.data.getStyle()); rotulos?.draw(); }
   else if (lmap) {
-    lcamada.setStyle(estiloLivre);
-    lcamada.eachLayer(c => { if (c.feature.properties.id === sel) c.bringToFront(); });
-    atualizarRotulosLivres();
+    if (lselAnt) lmap.setFeatureState({source: 'bairros', id: lselAnt}, {sel: false});
+    lselAnt = sel ? idNum[sel] : null;
+    if (lselAnt) lmap.setFeatureState({source: 'bairros', id: lselAnt}, {sel: true});
+    const f = ['==', ['get', 'id'], sel || ''];
+    lmap.setFilter('b-sel', f); lmap.setFilter('b-nome-sel', f);
+    lmap.setFilter('b-nomes', ['!=', ['get', 'id'], sel || '']);
   }
   else if (bboxTotal) desenharSvg();
 }
@@ -381,7 +391,7 @@ function enquadrar(id) {
     gmap.fitBounds({west: x0, south: y0, east: x1, north: y1}, 32);
     google.maps.event.addListenerOnce(gmap, 'idle', () => { if (gmap.getZoom() > 15) gmap.setZoom(15); });
   }
-  else if (lmap) lmap.fitBounds([[y0, x0], [y1, x1]], {padding: [32, 32], maxZoom: 15});
+  else if (lmap) lmap.fitBounds([[x0, y0], [x1, y1]], {padding: 32, maxZoom: 14, duration: 600});
 }
 
 /* ---------- busca e localização ---------- */
