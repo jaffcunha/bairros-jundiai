@@ -46,7 +46,8 @@ button{cursor:pointer}
 #itens button:hover{background:var(--soft)}
 #itens .nome{flex:1;font-weight:500}
 #itens .km{color:var(--mute);font-size:14px;font-variant-numeric:tabular-nums}
-.ponto{width:14px;height:14px;border-radius:4px;flex:none}
+.ponto{width:14px;height:14px;border-radius:4px;flex:none;border:2px dashed var(--vinho);opacity:.7}
+.ponto.serra{border:0;background:#2f7a43;opacity:.6}
 .vazio{color:var(--mute);padding:12px 4px}
 .fonte,.mini{color:var(--mute);font-size:13px;margin-top:16px}
 
@@ -102,12 +103,16 @@ button{cursor:pointer}
 #dica[hidden]{display:none}
 .leaflet-tooltip.dicaLivre{background:#1d1a1c;color:#fff;border:0;font:600 13px/1 Inter,sans-serif;padding:7px 10px;box-shadow:none}
 .leaflet-tooltip.dicaLivre::before{border-top-color:#1d1a1c}
-.rotuloLivre span{display:inline-block;transform:translate(-50%,-50%);font:700 14px/1.1 Inter,sans-serif;color:#1d1a1c;text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 3px #fff;white-space:nowrap}
+.rotuloBairro span{display:inline-block;transform:translate(-50%,-50%);font:600 11px/1.1 Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#6b4a58;text-shadow:0 0 2px #fff,0 0 3px #fff,0 0 4px #fff;white-space:nowrap;pointer-events:none}
+.rotuloBairro.sel{z-index:1000!important}
+.rotuloBairro.sel span{font-size:14px;font-weight:700;letter-spacing:.03em;color:var(--vinho)}
+.rotulos-off .rotuloBairro{display:none}
+.rotulos-off .rotuloBairro.sel{display:block}
 .leaflet-container{font:inherit;background:var(--soft)}
 
 /* Rótulos sobre o Google Maps */
-.rotulo{position:absolute;transform:translate(-50%,-50%);font:600 12px/1.1 Inter,sans-serif;color:#1d1a1c;text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 3px #fff;white-space:nowrap;pointer-events:none}
+.rotulo{position:absolute;transform:translate(-50%,-50%);font:600 11px/1.1 Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#6b4a58;text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 3px #fff;white-space:nowrap;pointer-events:none}
 .rotulos-off .rotulo{display:none}
 .rotulos-off .rotulo.sel{display:block}
-.rotulo.sel{font-size:14px;font-weight:700}
+.rotulo.sel{font-size:14px;font-weight:700;letter-spacing:.03em;color:var(--vinho)}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}

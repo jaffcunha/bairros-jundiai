@@ -30,7 +30,7 @@ let sel = null, aba = 'pontos';
 let G = null;            // {Place, Rank} quando o Google carregou
 let googleFalhou = false;
 let gmap = null, pontos = null, rotulos = null;
-let lmap = null, lcamada = null, lrotulo = null, lvoce = null; // mapa livre (Leaflet + OpenStreetMap)
+let lmap = null, lcamada = null, lrotulos = [], lvoce = null; // mapa livre (Leaflet + OpenStreetMap)
 const cache = new Map(); // `${bairro}:${categoria}` -> Promise<Place[]> (só nesta sessão)
 
 /* ---------- geometria ---------- */
@@ -85,7 +85,7 @@ function renderLista() {
     : a.properties.nome.localeCompare(b.properties.nome, 'pt-BR'));
   $('#itens').innerHTML = l.length ? l.map(f => {
     const p = f.properties;
-    return `<li><button type="button" data-id="${esc(p.id)}"><span class="ponto" style="background:${corDe(p)}"></span><span class="nome">${esc(p.nome)}${p.tipo === 'reserva' ? ' <small>(área de proteção)</small>' : ''}</span><span class="km">${fmtKm(p.area_km2)}</span></button></li>`;
+    return `<li><button type="button" data-id="${esc(p.id)}"><span class="ponto${p.tipo === 'reserva' ? ' serra' : ''}"></span><span class="nome">${esc(p.nome)}${p.tipo === 'reserva' ? ' <small>(área de proteção)</small>' : ''}</span><span class="km">${fmtKm(p.area_km2)}</span></button></li>`;
   }).join('') : `<li class="vazio">Nenhum bairro com esse nome. Toque em Enter para procurar a rua ou o lugar no Google.</li>`;
 }
 
@@ -234,16 +234,16 @@ async function iniciarGoogle(chave) {
   gmap = new GMap($('#mapa'), {
     center: CENTRO, zoom: 11, gestureHandling: 'greedy', clickableIcons: false,
     mapTypeControl: false, streetViewControl: false, fullscreenControl: false,
-    styles: [{featureType: 'poi', elementType: 'labels', stylers: [{visibility: 'off'}]}, {featureType: 'transit', stylers: [{visibility: 'off'}]}],
   });
   gmap.data.addGeoJson(geo, {idPropertyName: 'id'});
   gmap.data.setStyle(f => {
     const s = f.getProperty('id') === sel;
-    return {fillColor: corDe({tipo: f.getProperty('tipo'), cor: f.getProperty('cor')}), fillOpacity: s ? 0.1 : 0.3,
-      strokeColor: s ? VINHO : '#ffffff', strokeWeight: s ? 4 : 1.2, zIndex: s ? 2 : 1};
+    const serra = f.getProperty('tipo') === 'reserva';
+    return {fillColor: s ? VINHO : serra ? COR_SERRA : VINHO, fillOpacity: s ? 0.1 : serra ? 0.06 : 0.01,
+      strokeColor: VINHO, strokeOpacity: s ? 1 : 0.55, strokeWeight: s ? 3.5 : 1.4, zIndex: s ? 2 : 1};
   });
   gmap.data.addListener('click', e => { limparAviso(); selecionar(e.feature.getProperty('id')); });
-  gmap.data.addListener('mouseover', e => { gmap.data.overrideStyle(e.feature, {fillOpacity: 0.5}); mostrarDica(e.feature.getProperty('nome'), e.domEvent); });
+  gmap.data.addListener('mouseover', e => { gmap.data.overrideStyle(e.feature, {fillOpacity: 0.14}); mostrarDica(e.feature.getProperty('nome'), e.domEvent); });
   gmap.data.addListener('mousemove', e => mostrarDica(e.feature.getProperty('nome'), e.domEvent));
   gmap.data.addListener('mouseout', () => { gmap.data.revertStyle(); esconderDica(); });
 
@@ -265,7 +265,7 @@ async function iniciarGoogle(chave) {
     }
     draw() {
       const pr = this.getProjection(); if (!pr) return;
-      this.div.classList.toggle('rotulos-off', this.getMap().getZoom() < 13);
+      this.div.classList.toggle('rotulos-off', this.getMap().getZoom() < 12.5);
       for (const [f, d] of this.els) {
         const [lng, lat] = f.properties.rotulo;
         const p = pr.fromLatLngToDivPixel(new google.maps.LatLng(lat, lng));
@@ -317,9 +317,15 @@ function carregarArquivo(tag, url) {
   });
 }
 const estiloLivre = f => {
-  const s = f.properties.id === sel;
-  return {fillColor: corDe(f.properties), fillOpacity: s ? 0.08 : 0.25, color: s ? VINHO : '#ffffff', weight: s ? 4 : 1.5, opacity: s ? 1 : 0.9};
+  const s = f.properties.id === sel, serra = f.properties.tipo === 'reserva';
+  return s ? {fillColor: VINHO, fillOpacity: 0.1, color: VINHO, weight: 3.5, opacity: 1, dashArray: null}
+    : {fillColor: serra ? COR_SERRA : VINHO, fillOpacity: serra ? 0.08 : 0.01, color: VINHO, weight: 1.6, opacity: 0.7, dashArray: '6 5'};
 };
+function atualizarRotulosLivres() {
+  if (!lmap) return;
+  lmap.getContainer().classList.toggle('rotulos-off', lmap.getZoom() < 12.5);
+  for (const [id, m] of lrotulos) m.getElement()?.classList.toggle('sel', id === sel);
+}
 async function iniciarLivre() {
   if (!window.L) await Promise.all([carregarArquivo('link', LEAFLET + 'leaflet.min.css'), carregarArquivo('script', LEAFLET + 'leaflet.min.js')]);
   $('#mapa').innerHTML = '';
@@ -333,11 +339,17 @@ async function iniciarLivre() {
     onEachFeature: (f, camada) => {
       camada.bindTooltip(f.properties.nome, {sticky: true, direction: 'top', offset: [0, -8], className: 'dicaLivre'});
       camada.on('click', () => { limparAviso(); selecionar(f.properties.id); });
-      camada.on('mouseover', () => camada.setStyle({fillOpacity: 0.45}));
+      camada.on('mouseover', () => camada.setStyle({fillOpacity: 0.14}));
       camada.on('mouseout', () => lcamada.resetStyle(camada));
     },
   }).addTo(lmap);
-  destacar(); enquadrar(sel);
+  lrotulos = bairros.map(f => {
+    const [lng, lat] = f.properties.rotulo;
+    const m = L.marker([lat, lng], {interactive: false, keyboard: false, icon: L.divIcon({className: 'rotuloBairro', html: `<span>${esc(f.properties.nome)}</span>`, iconSize: null})}).addTo(lmap);
+    return [f.properties.id, m];
+  });
+  lmap.on('zoomend', atualizarRotulosLivres);
+  destacar(); enquadrar(sel); atualizarRotulosLivres();
 }
 
 /* ---------- mapa: contornos sem chave ---------- */
@@ -359,18 +371,17 @@ function destacar() {
   else if (lmap) {
     lcamada.setStyle(estiloLivre);
     lcamada.eachLayer(c => { if (c.feature.properties.id === sel) c.bringToFront(); });
-    if (lrotulo) { lrotulo.remove(); lrotulo = null; }
-    if (sel) {
-      const [lng, lat] = porId[sel].properties.rotulo;
-      lrotulo = L.marker([lat, lng], {interactive: false, keyboard: false, icon: L.divIcon({className: 'rotuloLivre', html: `<span>${esc(porId[sel].properties.nome)}</span>`, iconSize: null})}).addTo(lmap);
-    }
+    atualizarRotulosLivres();
   }
   else if (bboxTotal) desenharSvg();
 }
 function enquadrar(id) {
   const [x0, y0, x1, y1] = id ? porId[id].bbox : bboxTotal;
-  if (gmap) gmap.fitBounds({west: x0, south: y0, east: x1, north: y1}, 24);
-  else if (lmap) lmap.fitBounds([[y0, x0], [y1, x1]], {padding: [16, 16]});
+  if (gmap) {
+    gmap.fitBounds({west: x0, south: y0, east: x1, north: y1}, 32);
+    google.maps.event.addListenerOnce(gmap, 'idle', () => { if (gmap.getZoom() > 15) gmap.setZoom(15); });
+  }
+  else if (lmap) lmap.fitBounds([[y0, x0], [y1, x1]], {padding: [32, 32], maxZoom: 15});
 }
 
 /* ---------- busca e localização ---------- */
